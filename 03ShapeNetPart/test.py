@@ -1,23 +1,10 @@
-import argparse
-from pathlib import Path
-
-parser = argparse.ArgumentParser(description="Evaluate a PointSNR checkpoint.")
-parser.add_argument(
-    "--ckpt",
-    type=Path,
-    default=Path(__file__).resolve().parent / "output/model/mymodel/best.pt",
-    help="Path to the trained checkpoint.",
-)
-args = parser.parse_args()
-if not args.ckpt.is_file():
-    parser.error(f"checkpoint file not found: {args.ckpt}")
-
 import torch
 import torch.nn.functional as F
 from torch.cuda.amp import autocast
 from shapenetpart import PartTest
 from torch.utils.data import DataLoader
 import sys
+from pathlib import Path
 
 sys.path.append(str(Path(__file__).absolute().parent.parent))
 import utils.util as util
@@ -32,7 +19,7 @@ testdlr = DataLoader(PartTest(), batch_size=batch_size,
                      pin_memory=True, num_workers=6)
 
 model = MyModel(my_args).cuda()
-util.load_state(args.ckpt, model=model)
+util.load_state("/home/yy/01PointAT/03ShapeNetPart/output/model/mymodel3/best.pt", model=model)
 model.eval()
 
 cls_mious = torch.zeros(16, dtype=torch.float32).cuda(non_blocking=True)

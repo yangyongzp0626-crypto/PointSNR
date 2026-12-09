@@ -16,18 +16,27 @@ import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, Subset
 
-from test import (
-    CHECKPOINT_DIR,
-    CONFIG_PATH,
-    DEFAULT_DATA_DIR,
-    INPUT_SCALE,
-    MODEL_DIR,
-    MODEL_PATH,
-    OUT_DIR,
-    ModelNet40C,
-    build_model,
-    load_checkpoint,
-)
+ROOT = Path("/home/yy/04PointSNR")
+M40 = ROOT / "01ModelNet40"
+C_DIR = ROOT / "01ModelNet40_c"
+OUT = ROOT / "ablation"
+
+sys.path.insert(0, str(C_DIR))
+
+_argv = sys.argv
+sys.argv = ["routing_diagnostics.py"]
+import test  # noqa: E402
+sys.argv = _argv
+
+
+def build_and_load(model_path, config_path, ckpt_path, tag):
+    test.MODEL_PATH = str(model_path)
+    test.CONFIG_PATH = str(config_path)
+    test.MODEL_NAME = f"{Path(model_path).stem}_{tag}"
+    test.CONFIG_NAME = f"cfg_{tag}"
+    model = test.build_model()
+    test.load_checkpoint(model, ckpt_path)
+    return model
 
 
 def collect_stages(aux):
@@ -148,9 +157,6 @@ def mean_std(vals):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gpu", type=int, default=0)
-    ap.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
-    ap.add_argument("--checkpoint-dir", type=Path, default=CHECKPOINT_DIR)
-    ap.add_argument("--out-dir", type=Path, default=OUT_DIR)
     ap.add_argument("--seeds", type=int, nargs="+", default=[1, 2, 3])
     ap.add_argument("--max-batches", type=int, default=16)
     ap.add_argument("--perms", type=int, default=5)
@@ -161,8 +167,8 @@ def main():
     torch.cuda.set_device(device)
     torch.set_float32_matmul_precision("high")
 
-    dataset = ModelNet40C(
-        split="clean", data_root=args.data_dir, input_scale=INPUT_SCALE
+    dataset = test.ModelNet40C(
+        split="clean", data_root=test.DATA_DIR, input_scale=test.INPUT_SCALE
     )
     full_loader = DataLoader(
         dataset, batch_size=32, shuffle=False, num_workers=4, pin_memory=True
@@ -176,10 +182,10 @@ def main():
     )
 
     variants = {
-        "PointSNR": (MODEL_PATH, CONFIG_PATH, "mymodel_3"),
+        "PointSNR": (M40 / "mymodel_3.py", M40 / "config.py", "mymodel_3"),
         "No-diversity": (
-            MODEL_DIR / "mymodel_3_ab_wo_aux.py",
-            CONFIG_PATH,
+            M40 / "mymodel_3_ab_wo_aux.py",
+            M40 / "config.py",
             "mymodel_3_ab_wo_aux",
         ),
     }
@@ -187,11 +193,10 @@ def main():
     rows = []
     for vname, (model_path, cfg_path, prefix) in variants.items():
         for seed in args.seeds:
-            ckpt = args.checkpoint_dir / f"{prefix}_{seed}" / "best.pt"
+            ckpt = M40 / "output" / "model" / f"{prefix}_{seed}" / "best.pt"
             print(f"[{vname} seed{seed}] {ckpt}", flush=True)
-            model = build_model(model_path, cfg_path)
-            load_checkpoint(model, ckpt)
-            snm_cls = sys.modules[type(model).__module__].SubNeighborhoodMax
+            model = build_and_load(model_path, cfg_path, ckpt, f"{vname}_{seed}")
+            snm_cls = sys.modules[test.MODEL_NAME].SubNeighborhoodMax
 
             stats = routing_stats(model, small_loader, device, args.max_batches)
             base_oa = eval_oa(model, full_loader, device)
@@ -281,8 +286,7 @@ def main():
                     f"cos={cm:.4f}±{cs:.4f}  cleanOA={om:.2f}±{os_:.2f}"
                 )
 
-    args.out_dir.mkdir(parents=True, exist_ok=True)
-    out_csv = args.out_dir / "routing_diagnostics.csv"
+    out_csv = OUT / "routing_diagnostics.csv"
     fields = list(rows[0].keys())
     with out_csv.open("w", newline="", encoding="utf-8-sig") as fp:
         w = csv.DictWriter(fp, fieldnames=fields)

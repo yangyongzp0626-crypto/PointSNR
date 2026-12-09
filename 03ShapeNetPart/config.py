@@ -1,14 +1,10 @@
-import os
 from types import SimpleNamespace
 from pathlib import Path
 from torch import nn
 import torch
 
 # ShapeNetPart dataset path
-DATA_ROOT = Path(
-    os.environ.get("POINTSNR_DATA_ROOT", Path(__file__).resolve().parents[1] / "data")
-).expanduser()
-data_path = DATA_ROOT / "shapenetcore_partanno_segmentation_benchmark_v0_normal"
+data_path = Path("/home/yy/data/shapenetcore_partanno_segmentation_benchmark_v0_normal")
 
 presample_path = data_path.parent / "shapenet_part_presample.pt"
 

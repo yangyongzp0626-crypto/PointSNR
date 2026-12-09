@@ -2,8 +2,8 @@ import argparse
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--model", type=str, default="mymodel")
-parser.add_argument("--config", type=str, default="config")
-parser.add_argument("--cur_id", type=str, default="mymodel")
+parser.add_argument("--config", type=str, default="config2")
+parser.add_argument("--cur_id", type=str, default="00.1")
 args = parser.parse_args()
 
 MODEL = args.model

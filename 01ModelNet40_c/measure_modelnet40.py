@@ -5,15 +5,21 @@ import argparse
 import csv
 import importlib.util
 import json
+import os
 import sys
 import time
 from pathlib import Path
 
 import torch
 
-ROOT = Path(__file__).resolve().parents[1]
-MODEL_DIR = ROOT / "01ModelNet40"
-OUT_DIR = ROOT / "01ModelNet40_c" / "output"
+ROOT = Path("/home/yy/04PointSNR")
+M40 = ROOT / "01ModelNet40"
+UD = Path("/home/yy/04PointUD/ModelNet40_c")
+OUT = ROOT / "ablation"
+
+os.chdir(M40)
+sys.path.insert(0, str(M40))
+sys.path.insert(0, str(ROOT))
 
 
 def load_module(name, path):
@@ -22,6 +28,13 @@ def load_module(name, path):
     sys.modules[name] = mod
     spec.loader.exec_module(mod)
     return mod
+
+
+cfg = load_module("m40_config", M40 / "config.py")
+pointsnr = load_module("m40_pointsnr", M40 / "mymodel_3.py")
+ptv1 = load_module("m40_ptv1", M40 / "mymodel_ab_ptv1_style.py")
+ptv2 = load_module("m40_ptv2", M40 / "mymodel_ab_ptv2_style.py")
+vanilla = load_module("m40_vanilla", UD / "mymodel3_vanilla.py")
 
 
 def count_params(model):
@@ -73,31 +86,24 @@ def main():
     ap.add_argument("--warmup", type=int, default=50)
     ap.add_argument("--groups", type=int, default=5)
     ap.add_argument("--iters", type=int, default=200)
-    ap.add_argument("--out-dir", type=Path, default=OUT_DIR)
-    ap.add_argument(
-        "--vanilla-model", type=Path, help="Optional vanilla baseline file exposing MyModel."
-    )
     args = ap.parse_args()
 
     device = torch.device(f"cuda:{args.gpu}")
     torch.cuda.set_device(device)
     torch.set_float32_matmul_precision("high")
 
-    cfg = load_module("config", MODEL_DIR / "config.py")
-    model_paths = {
-        "PointSNR": MODEL_DIR / "mymodel_3.py",
-        "PTv1-style local attention": MODEL_DIR / "mymodel_ab_ptv1_style.py",
-        "PTv2-style local attention": MODEL_DIR / "mymodel_ab_ptv2_style.py",
+    builders = {
+        "Vanilla Max": lambda: vanilla.MyModel(cfg.my_args),
+        "PTv1-style local attention": lambda: ptv1.MyModel(cfg.my_args),
+        "PTv2-style local attention": lambda: ptv2.MyModel(cfg.my_args),
+        "PointSNR": lambda: pointsnr.MyModel(cfg.my_args),
     }
-    if args.vanilla_model:
-        model_paths["Vanilla Max"] = args.vanilla_model
 
     xyz = torch.rand(1, 1024, 3, device=device)
     rows = []
-    for name, path in model_paths.items():
+    for name, builder in builders.items():
         print(f"\n=== {name} ===", flush=True)
-        module = load_module(path.stem, path)
-        model = module.MyModel(cfg.my_args).to(device).eval()
+        model = builder().to(device).eval()
         nparam = count_params(model)
         print(f"params: {nparam} ({nparam/1e6:.4f} M)", flush=True)
         flops = count_flops(model, xyz)
@@ -117,21 +123,20 @@ def main():
             "latency_wall_std_ms": f"{ws:.4f}",
             "latency_event_ms": f"{em:.4f}",
             "latency_event_std_ms": f"{es:.4f}",
-            "gpu": torch.cuda.get_device_name(device),
+            "gpu": f"RTX 4090 (physical cuda:{args.gpu})",
             "input": "1024 pts xyz, K=20, 40 classes",
-            "note": "Random initialization; FLOPs cover operators supported by FlopCounterMode.",
+            "note": "random-init weights; inference only; covered FLOPs exclude custom CUDA ops (FPS/KNN/Top-K); shared GPU",
         })
         del model
         torch.cuda.empty_cache()
 
-    args.out_dir.mkdir(parents=True, exist_ok=True)
-    out = args.out_dir / "modelnet40_efficiency.csv"
+    out = OUT / "modelnet40_efficiency.csv"
     with out.open("w", newline="", encoding="utf-8-sig") as fp:
         w = csv.DictWriter(fp, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
     print(f"\nwrote {out}")
-    with (args.out_dir / "modelnet40_efficiency.json").open("w", encoding="utf-8") as fp:
+    with (OUT / "modelnet40_efficiency.json").open("w", encoding="utf-8") as fp:
         json.dump(rows, fp, ensure_ascii=False, indent=2)
 
 

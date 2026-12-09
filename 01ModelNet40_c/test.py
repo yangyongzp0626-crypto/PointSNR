@@ -7,37 +7,86 @@ from pathlib import Path
 import torch
 from torch.utils.data import DataLoader
 
-from ModelNet40C import DEFAULT_DATA_DIR, ModelNet40C
+from ModelNet40C import ModelNet40C
 
 
 # =============================================================================
 # USER CONFIG
 # =============================================================================
 
-ROOT = Path(__file__).resolve().parents[1]
-MODEL_DIR = ROOT / "01ModelNet40"
-MODEL_PATH = MODEL_DIR / "mymodel_3.py"
-CONFIG_PATH = MODEL_DIR / "config.py"
-CHECKPOINT_DIR = MODEL_DIR / "output" / "model"
+MODEL_NAME = "mymodel_3"
+CONFIG_NAME = "config"
+
+MODEL_PATH = "/home/yy/04PointSNR/01ModelNet40/mymodel_3.py"
+CONFIG_PATH = "/home/yy/04PointSNR/01ModelNet40/config.py"
+
 MODEL_CLASS_NAME = "MyModel"
 CONFIG_OBJECT_NAME = "my_args"
-OUT_DIR = ROOT / "01ModelNet40_c" / "output"
 
+# Command-line overrides:
+#   --model-path P    model definition file (default: mymodel_3.py)
+#   --config-path P   config file (default: config.py)
+#   --ckpt P          explicit checkpoint .pt path
+#   --exp N           checkpoint output/model/mymodel_3_N/best.pt
+#   --name S          write OUT_DIR/S.csv and OUT_DIR/S.txt
+# Defaults keep the original third-experiment / mymodel_3 behaviour.
+DEFAULT_CKPT = (
+    "/home/yy/04PointSNR/01ModelNet40/output/model/"
+    "mymodel_3_3/best.pt"
+)
 
-def parse_args():
-    parser = argparse.ArgumentParser(description="Evaluate PointSNR on ModelNet-C.")
-    parser.add_argument("--model-path", type=Path, default=MODEL_PATH)
-    parser.add_argument("--config-path", type=Path, default=CONFIG_PATH)
-    parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
-    parser.add_argument("--out-dir", type=Path, default=OUT_DIR)
-    parser.add_argument("--name", default="mymodel_3", help="Result filename stem.")
-    checkpoint = parser.add_mutually_exclusive_group()
-    checkpoint.add_argument("--ckpt", type=Path, help="Path to a trained checkpoint.")
-    checkpoint.add_argument(
-        "--exp", type=int, help="Use output/model/mymodel_3_<exp>/best.pt."
+_parser = argparse.ArgumentParser(
+    description="Evaluate mymodel_3 checkpoints on ModelNet-C."
+)
+_parser.add_argument(
+    "--model-path",
+    default=MODEL_PATH,
+    help="Path to the model definition file.",
+)
+_parser.add_argument(
+    "--config-path",
+    default=CONFIG_PATH,
+    help="Path to the config file.",
+)
+_parser.add_argument(
+    "--ckpt",
+    default="",
+    help="Explicit checkpoint .pt path. Takes precedence over --exp.",
+)
+_parser.add_argument(
+    "--exp",
+    type=int,
+    default=None,
+    help="Checkpoint index: output/model/mymodel_3_<exp>/best.pt.",
+)
+_parser.add_argument(
+    "--name",
+    default="mymodel_3",
+    help="Output file base name, without extension (default: mymodel_3).",
+)
+ARGS = _parser.parse_args()
+
+MODEL_PATH = ARGS.model_path
+CONFIG_PATH = ARGS.config_path
+MODEL_NAME = Path(MODEL_PATH).stem
+CONFIG_NAME = Path(CONFIG_PATH).stem
+
+if ARGS.ckpt:
+    CKPT_PATH = ARGS.ckpt
+elif ARGS.exp is not None:
+    CKPT_PATH = (
+        "/home/yy/04PointSNR/01ModelNet40/output/model/"
+        f"mymodel_3_{ARGS.exp}/best.pt"
     )
-    return parser.parse_args()
+else:
+    CKPT_PATH = DEFAULT_CKPT
 
+DATA_DIR = "/home/yy/data/modelnet_c"
+
+OUT_DIR = "/home/yy/04PointSNR/01ModelNet40_c/output"
+
+OUTPUT_CSV_NAME = f"{ARGS.name}.csv"
+OUTPUT_TXT_NAME = f"{ARGS.name}.txt"
 
 BATCH_SIZE = 32
 NUM_WORKERS = 4
@@ -83,7 +132,7 @@ DGCNN_OA = {
 # =============================================================================
 
 def load_module_from_path(module_name, file_path):
-    file_path = Path(file_path).expanduser().resolve()
+    file_path = Path(file_path)
 
     if not file_path.is_file():
         raise FileNotFoundError(
@@ -111,13 +160,33 @@ def load_module_from_path(module_name, file_path):
     return module
 
 
-def build_model(model_path=MODEL_PATH, config_path=CONFIG_PATH):
-    # The model or one of its imports may use the dataset-local config.
-    config_module = load_module_from_path("config", config_path)
-    model_module = load_module_from_path(Path(model_path).stem, model_path)
+def build_model():
+    # Load config first and register it as "config".
+    config_module = load_module_from_path(
+        CONFIG_NAME,
+        CONFIG_PATH
+    )
+
+    model_module = load_module_from_path(
+        MODEL_NAME,
+        MODEL_PATH
+    )
+
+    if not hasattr(model_module, MODEL_CLASS_NAME):
+        raise AttributeError(
+            f"Model file '{MODEL_PATH}' has no class "
+            f"'{MODEL_CLASS_NAME}'."
+        )
+
+    if not hasattr(config_module, CONFIG_OBJECT_NAME):
+        raise AttributeError(
+            f"Config file '{CONFIG_PATH}' has no object "
+            f"'{CONFIG_OBJECT_NAME}'."
+        )
 
     model_class = getattr(model_module, MODEL_CLASS_NAME)
     model_cfg = getattr(config_module, CONFIG_OBJECT_NAME)
+
     return model_class(model_cfg)
 
 
@@ -181,7 +250,7 @@ def load_checkpoint(model, ckpt_path):
         checkpoint = torch.load(
             ckpt_path,
             map_location="cpu",
-            weights_only=True,
+            weights_only=False,
         )
     except TypeError:
         checkpoint = torch.load(
@@ -306,10 +375,10 @@ def evaluate_one(model, loader, device):
     return oa, macc
 
 
-def build_loader(split, data_dir):
+def build_loader(split):
     dataset = ModelNet40C(
         split=split,
-        data_root=data_dir,
+        data_root=DATA_DIR,
         input_scale=INPUT_SCALE,
     )
 
@@ -331,26 +400,21 @@ def build_loader(split, data_dir):
 # =============================================================================
 
 def main():
-    args = parse_args()
-    ckpt_path = args.ckpt
-    if ckpt_path is None:
-        run = "mymodel" if args.exp is None else f"mymodel_3_{args.exp}"
-        ckpt_path = CHECKPOINT_DIR / run / "best.pt"
-    out_dir = args.out_dir
+    out_dir = Path(OUT_DIR)
     out_dir.mkdir(
         parents=True,
         exist_ok=True
     )
 
-    csv_path = out_dir / f"{args.name}.csv"
-    txt_path = out_dir / f"{args.name}.txt"
+    csv_path = out_dir / OUTPUT_CSV_NAME
+    txt_path = out_dir / OUTPUT_TXT_NAME
 
     logger = TeeLogger(txt_path)
 
     try:
         if not torch.cuda.is_available():
             raise RuntimeError(
-                "CUDA is required for PointSNR evaluation."
+                "CUDA is required by the current GAA/PointGP model."
             )
 
         device = torch.device("cuda")
@@ -358,13 +422,13 @@ def main():
         logger.log("=" * 96)
         logger.log("ModelNet-C / PointCloud-C Evaluation")
         logger.log("=" * 96)
-        logger.log(f"MODEL_PATH         : {args.model_path}")
-        logger.log(f"CONFIG_PATH        : {args.config_path}")
+        logger.log(f"MODEL_PATH         : {MODEL_PATH}")
+        logger.log(f"CONFIG_PATH        : {CONFIG_PATH}")
         logger.log(f"MODEL_CLASS_NAME   : {MODEL_CLASS_NAME}")
         logger.log(f"CONFIG_OBJECT_NAME : {CONFIG_OBJECT_NAME}")
-        logger.log(f"CKPT_PATH          : {ckpt_path}")
-        logger.log(f"DATA_DIR           : {args.data_dir}")
-        logger.log(f"OUT_DIR            : {out_dir}")
+        logger.log(f"CKPT_PATH          : {CKPT_PATH}")
+        logger.log(f"DATA_DIR           : {DATA_DIR}")
+        logger.log(f"OUT_DIR            : {OUT_DIR}")
         logger.log(f"CSV                : {csv_path}")
         logger.log(f"TXT                : {txt_path}")
         logger.log(f"BATCH_SIZE         : {BATCH_SIZE}")
@@ -373,8 +437,8 @@ def main():
         logger.log(f"USE_AMP            : {USE_AMP}")
         logger.log("=" * 96)
 
-        model = build_model(args.model_path, args.config_path).to(device)
-        load_checkpoint(model, ckpt_path)
+        model = build_model().to(device)
+        load_checkpoint(model, CKPT_PATH)
 
         logger.log("Checkpoint loaded successfully.")
         logger.log()
@@ -385,7 +449,7 @@ def main():
         # Clean
         # ---------------------------------------------------------------------
 
-        clean_dataset, clean_loader = build_loader("clean", args.data_dir)
+        clean_dataset, clean_loader = build_loader("clean")
 
         logger.log("-" * 96)
         logger.log(
@@ -439,7 +503,7 @@ def main():
             for level in LEVELS:
                 split = f"{corruption}_{level}"
 
-                dataset, loader = build_loader(split, args.data_dir)
+                dataset, loader = build_loader(split)
 
                 oa, macc = evaluate_one(
                     model,

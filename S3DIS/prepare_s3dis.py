@@ -1,16 +1,25 @@
-"""Convert the aligned S3DIS annotations to per-room tensors.
+"""
+    code adapted from https://github.com/aRI0U/RandLA-Net-pytorch/blob/master/utils/prepare_s3dis.py
 
-Adapted from the RandLA-Net PyTorch preprocessing script:
-https://github.com/aRI0U/RandLA-Net-pytorch/blob/master/utils/prepare_s3dis.py
+    1. set raw dataset path  xxx/Stanford3dDataset_v1.2_Aligned_Version   in line 8 of config.py
+    2. set processed dataset path (default: xxx/s3dis)  in line 10-12 of config.py
+    3. run the code, if sth goes wrong, follow the error message, 
+       locate and replace the illegal character with a space " ",
+       re-run
+       
+       sample err msg:
+       ValueError: the number of columns changed from 6 to 5 at row 180389; use `usecols` to select a subset and avoid this error
+       use this and preceding printed filename to locate room, object, row
 """
 
 import torch
 import numpy as np
+from pathlib import Path
 import warnings
 from config import raw_data_path, processed_data_path
-
-if not raw_data_path.is_dir():
-    raise FileNotFoundError(f"S3DIS dataset directory not found: {raw_data_path}")
+from pathlib import Path
+import sys
+sys.path.append(str(Path(__file__).absolute().parent.parent))
 
 print(f"Processed data will be saved in:\n{processed_data_path}")
 

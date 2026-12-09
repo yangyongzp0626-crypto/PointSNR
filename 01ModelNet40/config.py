@@ -1,12 +1,8 @@
-import os
 from types import SimpleNamespace
 from torch import nn
 import torch
 from pathlib import Path
-DATA_ROOT = Path(
-    os.environ.get("POINTSNR_DATA_ROOT", Path(__file__).resolve().parents[1] / "data")
-).expanduser()
-data_path = DATA_ROOT / "modelnet40_ply_hdf5_2048"
+data_path = Path("/home/yy/data/modelnet40_ply_hdf5_2048")
 
 epoch = 600
 warmup = 60

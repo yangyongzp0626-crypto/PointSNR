@@ -1,4 +1,3 @@
-import os
 from pathlib import Path
 from types import SimpleNamespace
 from copy import deepcopy
@@ -6,10 +5,7 @@ from torch import nn
 import torch
 
 # S3DIS dataset path
-DATA_ROOT = Path(
-    os.environ.get("POINTSNR_DATA_ROOT", Path(__file__).resolve().parents[1] / "data")
-).expanduser()
-raw_data_path = DATA_ROOT / "Stanford3dDataset_v1.2_Aligned_Version"
+raw_data_path = Path("/home/yy/data/Stanford3dDataset_v1.2_Aligned_Version")
 
 processed_data_path = raw_data_path.parent / "s3dis"
 # if you want to set the processed dataset path, uncomment here

@@ -1,23 +1,10 @@
-import argparse
-from pathlib import Path
-
-parser = argparse.ArgumentParser(description="Evaluate a PointSNR checkpoint.")
-parser.add_argument(
-    "--ckpt",
-    type=Path,
-    default=Path(__file__).resolve().parent / "output/model/mymodel/best.pt",
-    help="Path to the trained checkpoint.",
-)
-args = parser.parse_args()
-if not args.ckpt.is_file():
-    parser.error(f"checkpoint file not found: {args.ckpt}")
-
 import torch
 from torch import nn
 import torch.nn.functional as F
 from s3dis import S3DIS, s3dis_test_collate_fn
 from torch.utils.data import DataLoader
 import sys
+from pathlib import Path
 sys.path.append(str(Path(__file__).absolute().parent.parent))
 import utils.util as util
 from mymodel import MyModel
@@ -33,7 +20,7 @@ testdlr = DataLoader(S3DIS(s3dis_args, partition="5", loop=loop, train=False, te
 
 model = MyModel(my_args).cuda()
 
-util.load_state(args.ckpt, model=model)
+util.load_state("/home/yy/01PointAT/S3DIS/output/model/mymodel.3/best.pt", model=model)
 
 model.eval()
 

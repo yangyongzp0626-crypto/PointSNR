@@ -1,4 +1,3 @@
-import os
 from types import SimpleNamespace
 from torch import nn
 import torch
@@ -6,10 +5,7 @@ from pathlib import Path
 
 # ScanObjectNN dataset path
 # the folder should contain main_split/
-DATA_ROOT = Path(
-    os.environ.get("POINTSNR_DATA_ROOT", Path(__file__).resolve().parents[1] / "data")
-).expanduser()
-data_path = DATA_ROOT / "h5_files"
+data_path = Path("/home/yy/data/h5_files")
 
 epoch = 500  # 250
 warmup = 20
@@ -34,3 +30,4 @@ my_args.act = nn.GELU
 my_args.mlp_ratio = 2
 my_args.cor_std = [2.2, 4.4, 8.8]
 
+my_args.all_dist = torch.load("dist.pt")

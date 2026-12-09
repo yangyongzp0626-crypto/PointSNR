@@ -1,14 +1,7 @@
-import os
 import h5py
 import torch
 from torch.utils.data import Dataset
 from pathlib import Path
-
-
-DATA_ROOT = Path(
-    os.environ.get("POINTSNR_DATA_ROOT", Path(__file__).resolve().parents[1] / "data")
-).expanduser()
-DEFAULT_DATA_DIR = DATA_ROOT / "modelnet_c"
 
 
 class ModelNet40C(Dataset):
@@ -16,7 +9,7 @@ class ModelNet40C(Dataset):
     Official ModelNet-C / PointCloud-C HDF5 loader.
 
     Expected directory:
-        modelnet_c/
+        /home/yy/data/modelnet_c/
             clean.h5
             scale_0.h5 ... scale_4.h5
             jitter_0.h5 ... jitter_4.h5
@@ -38,7 +31,7 @@ class ModelNet40C(Dataset):
     def __init__(
         self,
         split="clean",
-        data_root=DEFAULT_DATA_DIR,
+        data_root="/home/yy/data/modelnet_c",
         input_scale=40.0,
     ):
         super().__init__()
@@ -99,7 +92,7 @@ class ModelNet40C(Dataset):
 if __name__ == "__main__":
     dataset = ModelNet40C(
         split="clean",
-        data_root=DEFAULT_DATA_DIR,
+        data_root="/home/yy/data/modelnet_c",
         input_scale=40.0,
     )
 

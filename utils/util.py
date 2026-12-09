@@ -1,7 +1,7 @@
 import torch
 
 def load_state(fn, **args):
-    state = torch.load(fn, map_location="cpu", weights_only=True)
+    state = torch.load(fn)
     for i in args.keys():
         if hasattr(args[i], "load_state_dict"):
             args[i].load_state_dict(state[i])

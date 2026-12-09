@@ -9,16 +9,16 @@ os.environ["HDF5_USE_FILE_LOCKING"] = "FALSE"  # 保证数据完整性，防止�
 
 class ModelNet40(Dataset):
     def __init__(self, num_points=1024, partition='train'):
-        paths = list(data_path.glob(f"ply_data_{partition}*.h5"))
-        if not paths:
-            raise FileNotFoundError(f"No ModelNet40 {partition} HDF5 files found in {data_path}")
+        paths = data_path
+        paths = paths.glob(f"ply_data_{partition}*.h5")
         data, label = [], []
         for p in paths:
-            with h5py.File(p, "r") as f:
-                data.append(torch.from_numpy(f["data"][:]).float())
-                label.append(torch.from_numpy(f["label"][:]).long())
+            f = h5py.File(p, 'r')
+            data.append(torch.from_numpy(f['data'][:]).float())
+            label.append(torch.from_numpy(f['label'][:]).long())
+            f.close()
         self.data = torch.cat(data)
-        self.label = torch.cat(label).reshape(-1)
+        self.label = torch.cat(label).squeeze()
         self.num_points = num_points
         self.partition = partition
 

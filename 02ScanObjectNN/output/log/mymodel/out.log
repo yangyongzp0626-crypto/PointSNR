@@ -1,0 +1,1289 @@
+base scanobjectnn + SubNeighborhoodMax
+model: mymodel
+config: config
+use_aux_loss: True
+div_max_weight: 0.0001
+div_warmup_ratio: 0.3
+div_max_ratio: 0.005
+epoch 0:
+loss: 2.2454 || main_loss: 2.2454 || raw_div_loss: 11.99999 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.3677 || macc: 0.2905
+val:   acc: 0.4865 || macc: 0.4117
+duration: 49.53028130531311
+new best!
+epoch 1:
+loss: 2.04 || main_loss: 2.04 || raw_div_loss: 11.985247 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.481 || macc: 0.388
+val:   acc: 0.5802 || macc: 0.4898
+duration: 48.133896827697754
+new best!
+epoch 2:
+loss: 1.9623 || main_loss: 1.9623 || raw_div_loss: 11.087942 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.5266 || macc: 0.4357
+val:   acc: 0.6069 || macc: 0.5214
+duration: 47.46406555175781
+new best!
+epoch 3:
+loss: 1.8959 || main_loss: 1.8959 || raw_div_loss: 10.053926 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.5763 || macc: 0.4953
+val:   acc: 0.635 || macc: 0.5678
+duration: 48.55708456039429
+new best!
+epoch 4:
+loss: 1.8165 || main_loss: 1.8165 || raw_div_loss: 8.266256 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.62 || macc: 0.5502
+val:   acc: 0.6794 || macc: 0.638
+duration: 61.82090902328491
+new best!
+epoch 5:
+loss: 1.7935 || main_loss: 1.7935 || raw_div_loss: 6.565198 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.6388 || macc: 0.5796
+val:   acc: 0.6818 || macc: 0.621
+duration: 54.639370918273926
+new best!
+epoch 6:
+loss: 1.7623 || main_loss: 1.7623 || raw_div_loss: 7.028084 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.6603 || macc: 0.6079
+val:   acc: 0.7241 || macc: 0.6996
+duration: 48.10122752189636
+new best!
+epoch 7:
+loss: 1.7209 || main_loss: 1.7209 || raw_div_loss: 7.351807 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.6801 || macc: 0.6332
+val:   acc: 0.7075 || macc: 0.6901
+duration: 47.53770637512207
+epoch 8:
+loss: 1.7127 || main_loss: 1.7127 || raw_div_loss: 7.001442 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.6857 || macc: 0.6381
+val:   acc: 0.7772 || macc: 0.7504
+duration: 48.514726638793945
+new best!
+epoch 9:
+loss: 1.6823 || main_loss: 1.6823 || raw_div_loss: 6.618603 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7054 || macc: 0.6643
+val:   acc: 0.7554 || macc: 0.748
+duration: 49.46786952018738
+epoch 10:
+loss: 1.6673 || main_loss: 1.6673 || raw_div_loss: 6.627866 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7198 || macc: 0.6809
+val:   acc: 0.7512 || macc: 0.6977
+duration: 49.83064150810242
+epoch 11:
+loss: 1.6466 || main_loss: 1.6466 || raw_div_loss: 6.387489 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.731 || macc: 0.6945
+val:   acc: 0.8019 || macc: 0.7719
+duration: 51.37957239151001
+new best!
+epoch 12:
+loss: 1.6285 || main_loss: 1.6285 || raw_div_loss: 6.456137 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7344 || macc: 0.7026
+val:   acc: 0.8105 || macc: 0.787
+duration: 51.55273175239563
+new best!
+epoch 13:
+loss: 1.6187 || main_loss: 1.6187 || raw_div_loss: 6.312343 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7386 || macc: 0.7042
+val:   acc: 0.7956 || macc: 0.7756
+duration: 50.731791257858276
+epoch 14:
+loss: 1.612 || main_loss: 1.612 || raw_div_loss: 6.281867 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7466 || macc: 0.7114
+val:   acc: 0.8046 || macc: 0.7789
+duration: 50.769408226013184
+epoch 15:
+loss: 1.6004 || main_loss: 1.6004 || raw_div_loss: 5.973257 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7515 || macc: 0.7188
+val:   acc: 0.7988 || macc: 0.7848
+duration: 48.731958866119385
+epoch 16:
+loss: 1.5936 || main_loss: 1.5936 || raw_div_loss: 5.757049 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7563 || macc: 0.7248
+val:   acc: 0.8029 || macc: 0.7777
+duration: 51.21210837364197
+epoch 17:
+loss: 1.5814 || main_loss: 1.5814 || raw_div_loss: 5.683441 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7619 || macc: 0.731
+val:   acc: 0.7585 || macc: 0.7171
+duration: 50.81954288482666
+epoch 18:
+loss: 1.574 || main_loss: 1.574 || raw_div_loss: 4.940973 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7666 || macc: 0.7352
+val:   acc: 0.7925 || macc: 0.7644
+duration: 50.22809910774231
+epoch 19:
+loss: 1.5703 || main_loss: 1.5703 || raw_div_loss: 5.279114 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7678 || macc: 0.7373
+val:   acc: 0.8005 || macc: 0.7726
+duration: 51.02086544036865
+epoch 20:
+loss: 1.5663 || main_loss: 1.5663 || raw_div_loss: 5.530762 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7698 || macc: 0.7388
+val:   acc: 0.8019 || macc: 0.7787
+duration: 51.44282841682434
+epoch 21:
+loss: 1.5541 || main_loss: 1.5541 || raw_div_loss: 5.944122 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7768 || macc: 0.7474
+val:   acc: 0.83 || macc: 0.8138
+duration: 51.09312200546265
+new best!
+epoch 22:
+loss: 1.5422 || main_loss: 1.5422 || raw_div_loss: 5.704048 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7806 || macc: 0.7581
+val:   acc: 0.8126 || macc: 0.7884
+duration: 51.41602826118469
+epoch 23:
+loss: 1.537 || main_loss: 1.537 || raw_div_loss: 5.875372 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7897 || macc: 0.7643
+val:   acc: 0.8147 || macc: 0.7799
+duration: 51.027767181396484
+epoch 24:
+loss: 1.5249 || main_loss: 1.5249 || raw_div_loss: 6.016865 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7938 || macc: 0.7705
+val:   acc: 0.8498 || macc: 0.8304
+duration: 50.739914894104004
+new best!
+epoch 25:
+loss: 1.5151 || main_loss: 1.5151 || raw_div_loss: 6.243602 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.7958 || macc: 0.7739
+val:   acc: 0.8435 || macc: 0.8222
+duration: 50.78889274597168
+epoch 26:
+loss: 1.5025 || main_loss: 1.5025 || raw_div_loss: 6.285237 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8015 || macc: 0.7789
+val:   acc: 0.8425 || macc: 0.8163
+duration: 51.20560383796692
+epoch 27:
+loss: 1.488 || main_loss: 1.488 || raw_div_loss: 6.299771 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8118 || macc: 0.7891
+val:   acc: 0.8282 || macc: 0.8155
+duration: 50.71422719955444
+epoch 28:
+loss: 1.49 || main_loss: 1.49 || raw_div_loss: 6.256256 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8099 || macc: 0.7911
+val:   acc: 0.8251 || macc: 0.7926
+duration: 50.897053241729736
+epoch 29:
+loss: 1.4921 || main_loss: 1.4921 || raw_div_loss: 6.547834 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8124 || macc: 0.7891
+val:   acc: 0.8328 || macc: 0.7957
+duration: 50.287348985672
+epoch 30:
+loss: 1.483 || main_loss: 1.483 || raw_div_loss: 6.507457 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.814 || macc: 0.7927
+val:   acc: 0.831 || macc: 0.8066
+duration: 50.88960242271423
+epoch 31:
+loss: 1.4667 || main_loss: 1.4667 || raw_div_loss: 6.434846 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8197 || macc: 0.8004
+val:   acc: 0.8369 || macc: 0.8114
+duration: 50.55520033836365
+epoch 32:
+loss: 1.4703 || main_loss: 1.4703 || raw_div_loss: 5.840897 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8195 || macc: 0.7992
+val:   acc: 0.8387 || macc: 0.8255
+duration: 50.3112370967865
+epoch 33:
+loss: 1.4648 || main_loss: 1.4648 || raw_div_loss: 5.97647 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8206 || macc: 0.8047
+val:   acc: 0.8591 || macc: 0.8398
+duration: 51.22198271751404
+new best!
+epoch 34:
+loss: 1.448 || main_loss: 1.448 || raw_div_loss: 5.983187 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8308 || macc: 0.8151
+val:   acc: 0.8359 || macc: 0.8082
+duration: 50.81999444961548
+epoch 35:
+loss: 1.4516 || main_loss: 1.4516 || raw_div_loss: 5.917304 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8297 || macc: 0.8091
+val:   acc: 0.857 || macc: 0.8385
+duration: 50.43776512145996
+epoch 36:
+loss: 1.4524 || main_loss: 1.4524 || raw_div_loss: 5.693835 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8316 || macc: 0.8182
+val:   acc: 0.8078 || macc: 0.7858
+duration: 50.671814918518066
+epoch 37:
+loss: 1.4388 || main_loss: 1.4388 || raw_div_loss: 5.460184 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8395 || macc: 0.8248
+val:   acc: 0.8522 || macc: 0.8251
+duration: 50.52916932106018
+epoch 38:
+loss: 1.4407 || main_loss: 1.4407 || raw_div_loss: 5.322426 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.836 || macc: 0.8213
+val:   acc: 0.8494 || macc: 0.8219
+duration: 50.29086208343506
+epoch 39:
+loss: 1.4305 || main_loss: 1.4305 || raw_div_loss: 5.270259 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8429 || macc: 0.8257
+val:   acc: 0.8518 || macc: 0.8386
+duration: 50.716981172561646
+epoch 40:
+loss: 1.4316 || main_loss: 1.4316 || raw_div_loss: 5.08811 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8394 || macc: 0.8253
+val:   acc: 0.8543 || macc: 0.8369
+duration: 50.21730089187622
+epoch 41:
+loss: 1.422 || main_loss: 1.422 || raw_div_loss: 4.975939 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8492 || macc: 0.8336
+val:   acc: 0.8518 || macc: 0.8351
+duration: 51.13594388961792
+epoch 42:
+loss: 1.4254 || main_loss: 1.4254 || raw_div_loss: 5.105239 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8453 || macc: 0.8313
+val:   acc: 0.8414 || macc: 0.821
+duration: 50.20946264266968
+epoch 43:
+loss: 1.4219 || main_loss: 1.4219 || raw_div_loss: 5.452857 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8445 || macc: 0.8288
+val:   acc: 0.8563 || macc: 0.8443
+duration: 50.73513460159302
+epoch 44:
+loss: 1.4194 || main_loss: 1.4194 || raw_div_loss: 5.577694 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8471 || macc: 0.8327
+val:   acc: 0.8435 || macc: 0.8187
+duration: 51.191879749298096
+epoch 45:
+loss: 1.4111 || main_loss: 1.4111 || raw_div_loss: 6.076907 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8538 || macc: 0.8363
+val:   acc: 0.8567 || macc: 0.8327
+duration: 50.62495040893555
+epoch 46:
+loss: 1.398 || main_loss: 1.398 || raw_div_loss: 6.273001 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8601 || macc: 0.8469
+val:   acc: 0.8522 || macc: 0.8428
+duration: 50.7075936794281
+epoch 47:
+loss: 1.4098 || main_loss: 1.4098 || raw_div_loss: 6.376381 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.856 || macc: 0.8443
+val:   acc: 0.8633 || macc: 0.8413
+duration: 51.136194944381714
+new best!
+epoch 48:
+loss: 1.3943 || main_loss: 1.3943 || raw_div_loss: 6.280017 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8603 || macc: 0.8467
+val:   acc: 0.8529 || macc: 0.8325
+duration: 48.61784243583679
+epoch 49:
+loss: 1.4044 || main_loss: 1.4044 || raw_div_loss: 6.39712 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8551 || macc: 0.8436
+val:   acc: 0.865 || macc: 0.8422
+duration: 48.3259379863739
+new best!
+epoch 50:
+loss: 1.4075 || main_loss: 1.4075 || raw_div_loss: 6.287077 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8519 || macc: 0.8359
+val:   acc: 0.8539 || macc: 0.8277
+duration: 55.63188052177429
+epoch 51:
+loss: 1.3952 || main_loss: 1.3952 || raw_div_loss: 6.343686 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8597 || macc: 0.8484
+val:   acc: 0.8553 || macc: 0.8397
+duration: 56.23948788642883
+epoch 52:
+loss: 1.3954 || main_loss: 1.3954 || raw_div_loss: 6.476603 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8624 || macc: 0.8523
+val:   acc: 0.8657 || macc: 0.8403
+duration: 48.20875382423401
+new best!
+epoch 53:
+loss: 1.3912 || main_loss: 1.3912 || raw_div_loss: 6.474355 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8646 || macc: 0.854
+val:   acc: 0.8536 || macc: 0.8237
+duration: 47.80415177345276
+epoch 54:
+loss: 1.3846 || main_loss: 1.3846 || raw_div_loss: 6.728506 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8677 || macc: 0.858
+val:   acc: 0.8619 || macc: 0.842
+duration: 47.62368369102478
+epoch 55:
+loss: 1.3802 || main_loss: 1.3802 || raw_div_loss: 6.770805 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8692 || macc: 0.8574
+val:   acc: 0.8619 || macc: 0.8482
+duration: 47.98054814338684
+epoch 56:
+loss: 1.3857 || main_loss: 1.3857 || raw_div_loss: 6.380013 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8653 || macc: 0.8536
+val:   acc: 0.8664 || macc: 0.8485
+duration: 47.79827833175659
+new best!
+epoch 57:
+loss: 1.3828 || main_loss: 1.3828 || raw_div_loss: 6.448276 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8682 || macc: 0.8592
+val:   acc: 0.8609 || macc: 0.8497
+duration: 47.33043694496155
+epoch 58:
+loss: 1.3768 || main_loss: 1.3768 || raw_div_loss: 6.227664 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8736 || macc: 0.8629
+val:   acc: 0.8598 || macc: 0.8368
+duration: 48.419907093048096
+epoch 59:
+loss: 1.3809 || main_loss: 1.3809 || raw_div_loss: 6.098389 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8654 || macc: 0.8536
+val:   acc: 0.8609 || macc: 0.8428
+duration: 47.80250525474548
+epoch 60:
+loss: 1.3807 || main_loss: 1.3807 || raw_div_loss: 6.095308 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.87 || macc: 0.8583
+val:   acc: 0.8675 || macc: 0.8506
+duration: 47.941163778305054
+new best!
+epoch 61:
+loss: 1.3737 || main_loss: 1.3737 || raw_div_loss: 6.307762 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8785 || macc: 0.8697
+val:   acc: 0.8546 || macc: 0.8367
+duration: 47.53280544281006
+epoch 62:
+loss: 1.3627 || main_loss: 1.3627 || raw_div_loss: 6.2958 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8795 || macc: 0.8704
+val:   acc: 0.8661 || macc: 0.8587
+duration: 47.637539863586426
+epoch 63:
+loss: 1.3661 || main_loss: 1.3661 || raw_div_loss: 6.320378 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8769 || macc: 0.8685
+val:   acc: 0.8661 || macc: 0.8623
+duration: 47.64331912994385
+epoch 64:
+loss: 1.3663 || main_loss: 1.3663 || raw_div_loss: 6.356633 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8795 || macc: 0.8701
+val:   acc: 0.8657 || macc: 0.8535
+duration: 47.622090101242065
+epoch 65:
+loss: 1.3616 || main_loss: 1.3616 || raw_div_loss: 6.434795 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.871 || macc: 0.8621
+val:   acc: 0.8491 || macc: 0.8391
+duration: 47.1574649810791
+epoch 66:
+loss: 1.3498 || main_loss: 1.3498 || raw_div_loss: 6.426803 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8849 || macc: 0.8759
+val:   acc: 0.8407 || macc: 0.8158
+duration: 47.50394797325134
+epoch 67:
+loss: 1.3672 || main_loss: 1.3672 || raw_div_loss: 6.498558 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8764 || macc: 0.8686
+val:   acc: 0.8723 || macc: 0.8599
+duration: 47.84467649459839
+new best!
+epoch 68:
+loss: 1.3656 || main_loss: 1.3656 || raw_div_loss: 6.457016 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8782 || macc: 0.8714
+val:   acc: 0.8668 || macc: 0.8478
+duration: 48.17980337142944
+epoch 69:
+loss: 1.356 || main_loss: 1.356 || raw_div_loss: 6.795002 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8858 || macc: 0.8755
+val:   acc: 0.8772 || macc: 0.8494
+duration: 48.14739942550659
+new best!
+epoch 70:
+loss: 1.3592 || main_loss: 1.3592 || raw_div_loss: 6.711032 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8776 || macc: 0.8666
+val:   acc: 0.8709 || macc: 0.8454
+duration: 48.169264793395996
+epoch 71:
+loss: 1.3553 || main_loss: 1.3553 || raw_div_loss: 6.639341 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8825 || macc: 0.8734
+val:   acc: 0.8619 || macc: 0.8457
+duration: 48.20207738876343
+epoch 72:
+loss: 1.3529 || main_loss: 1.3529 || raw_div_loss: 6.536793 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8829 || macc: 0.8753
+val:   acc: 0.8595 || macc: 0.8468
+duration: 47.86641001701355
+epoch 73:
+loss: 1.345 || main_loss: 1.345 || raw_div_loss: 6.343136 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8893 || macc: 0.8821
+val:   acc: 0.8737 || macc: 0.8682
+duration: 46.48100233078003
+epoch 74:
+loss: 1.3507 || main_loss: 1.3507 || raw_div_loss: 6.527578 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8831 || macc: 0.8734
+val:   acc: 0.8668 || macc: 0.8518
+duration: 47.71232008934021
+epoch 75:
+loss: 1.3499 || main_loss: 1.3499 || raw_div_loss: 6.762154 || div_term: 0.0 || div_ratio: 0.0 || lambda_div: 0.00e+00
+train: acc: 0.8838 || macc: 0.8756
+val:   acc: 0.8505 || macc: 0.816
+duration: 48.12542223930359
+epoch 76:
+loss: 1.3477 || main_loss: 1.3477 || raw_div_loss: 6.748476 || div_term: 4e-06 || div_ratio: 3e-06 || lambda_div: 5.71e-07
+train: acc: 0.8866 || macc: 0.8798
+val:   acc: 0.8678 || macc: 0.8586
+duration: 48.15654373168945
+epoch 77:
+loss: 1.3411 || main_loss: 1.3411 || raw_div_loss: 6.672586 || div_term: 8e-06 || div_ratio: 6e-06 || lambda_div: 1.14e-06
+train: acc: 0.8895 || macc: 0.8807
+val:   acc: 0.8664 || macc: 0.8519
+duration: 47.533573627471924
+epoch 78:
+loss: 1.3393 || main_loss: 1.3393 || raw_div_loss: 6.176401 || div_term: 1.1e-05 || div_ratio: 8e-06 || lambda_div: 1.71e-06
+train: acc: 0.8932 || macc: 0.886
+val:   acc: 0.8768 || macc: 0.8516
+duration: 47.893824100494385
+epoch 79:
+loss: 1.3396 || main_loss: 1.3396 || raw_div_loss: 6.219172 || div_term: 1.4e-05 || div_ratio: 1.1e-05 || lambda_div: 2.29e-06
+train: acc: 0.8892 || macc: 0.8807
+val:   acc: 0.8633 || macc: 0.8432
+duration: 47.7607626914978
+epoch 80:
+loss: 1.3361 || main_loss: 1.336 || raw_div_loss: 6.422819 || div_term: 1.8e-05 || div_ratio: 1.4e-05 || lambda_div: 2.86e-06
+train: acc: 0.8937 || macc: 0.8853
+val:   acc: 0.8838 || macc: 0.8671
+duration: 46.83112072944641
+new best!
+epoch 81:
+loss: 1.3405 || main_loss: 1.3405 || raw_div_loss: 6.365341 || div_term: 2.2e-05 || div_ratio: 1.6e-05 || lambda_div: 3.43e-06
+train: acc: 0.8904 || macc: 0.8826
+val:   acc: 0.8706 || macc: 0.8436
+duration: 47.379634857177734
+epoch 82:
+loss: 1.338 || main_loss: 1.338 || raw_div_loss: 6.220668 || div_term: 2.5e-05 || div_ratio: 1.9e-05 || lambda_div: 4.00e-06
+train: acc: 0.8883 || macc: 0.8798
+val:   acc: 0.8654 || macc: 0.8575
+duration: 47.77312207221985
+epoch 83:
+loss: 1.331 || main_loss: 1.331 || raw_div_loss: 6.253685 || div_term: 2.9e-05 || div_ratio: 2.2e-05 || lambda_div: 4.57e-06
+train: acc: 0.8959 || macc: 0.8878
+val:   acc: 0.8612 || macc: 0.8417
+duration: 47.93406653404236
+epoch 84:
+loss: 1.3308 || main_loss: 1.3308 || raw_div_loss: 6.32631 || div_term: 3.3e-05 || div_ratio: 2.5e-05 || lambda_div: 5.14e-06
+train: acc: 0.8924 || macc: 0.8857
+val:   acc: 0.8765 || macc: 0.8627
+duration: 48.184468269348145
+epoch 85:
+loss: 1.3381 || main_loss: 1.3381 || raw_div_loss: 6.331098 || div_term: 3.6e-05 || div_ratio: 2.7e-05 || lambda_div: 5.71e-06
+train: acc: 0.8876 || macc: 0.8797
+val:   acc: 0.8661 || macc: 0.8513
+duration: 48.49801564216614
+epoch 86:
+loss: 1.3284 || main_loss: 1.3283 || raw_div_loss: 6.29205 || div_term: 4e-05 || div_ratio: 3e-05 || lambda_div: 6.29e-06
+train: acc: 0.8948 || macc: 0.886
+val:   acc: 0.8688 || macc: 0.8541
+duration: 48.01075315475464
+epoch 87:
+loss: 1.3326 || main_loss: 1.3326 || raw_div_loss: 6.151569 || div_term: 4.2e-05 || div_ratio: 3.2e-05 || lambda_div: 6.86e-06
+train: acc: 0.8913 || macc: 0.8854
+val:   acc: 0.8588 || macc: 0.836
+duration: 48.01385307312012
+epoch 88:
+loss: 1.3252 || main_loss: 1.3252 || raw_div_loss: 6.126705 || div_term: 4.6e-05 || div_ratio: 3.4e-05 || lambda_div: 7.43e-06
+train: acc: 0.8972 || macc: 0.8888
+val:   acc: 0.8574 || macc: 0.8411
+duration: 47.784793853759766
+epoch 89:
+loss: 1.327 || main_loss: 1.3269 || raw_div_loss: 6.245317 || div_term: 5e-05 || div_ratio: 3.8e-05 || lambda_div: 8.00e-06
+train: acc: 0.8976 || macc: 0.8912
+val:   acc: 0.8737 || macc: 0.8637
+duration: 47.825557231903076
+epoch 90:
+loss: 1.3249 || main_loss: 1.3248 || raw_div_loss: 6.334297 || div_term: 5.4e-05 || div_ratio: 4.1e-05 || lambda_div: 8.57e-06
+train: acc: 0.8987 || macc: 0.8939
+val:   acc: 0.8702 || macc: 0.852
+duration: 47.938355445861816
+epoch 91:
+loss: 1.329 || main_loss: 1.3289 || raw_div_loss: 6.184955 || div_term: 5.7e-05 || div_ratio: 4.3e-05 || lambda_div: 9.14e-06
+train: acc: 0.8916 || macc: 0.8823
+val:   acc: 0.8546 || macc: 0.8448
+duration: 47.158243894577026
+epoch 92:
+loss: 1.3236 || main_loss: 1.3235 || raw_div_loss: 6.129977 || div_term: 6e-05 || div_ratio: 4.5e-05 || lambda_div: 9.71e-06
+train: acc: 0.8996 || macc: 0.8907
+val:   acc: 0.8536 || macc: 0.8326
+duration: 47.66896629333496
+epoch 93:
+loss: 1.3239 || main_loss: 1.3238 || raw_div_loss: 6.108355 || div_term: 6.3e-05 || div_ratio: 4.8e-05 || lambda_div: 1.03e-05
+train: acc: 0.8972 || macc: 0.8893
+val:   acc: 0.8734 || macc: 0.8658
+duration: 47.90187478065491
+epoch 94:
+loss: 1.3173 || main_loss: 1.3172 || raw_div_loss: 6.352802 || div_term: 6.9e-05 || div_ratio: 5.3e-05 || lambda_div: 1.09e-05
+train: acc: 0.9012 || macc: 0.896
+val:   acc: 0.8754 || macc: 0.8577
+duration: 47.84669351577759
+epoch 95:
+loss: 1.3157 || main_loss: 1.3156 || raw_div_loss: 6.175954 || div_term: 7.1e-05 || div_ratio: 5.4e-05 || lambda_div: 1.14e-05
+train: acc: 0.9022 || macc: 0.8931
+val:   acc: 0.8713 || macc: 0.8563
+duration: 47.80280661582947
+epoch 96:
+loss: 1.3199 || main_loss: 1.3198 || raw_div_loss: 6.077415 || div_term: 7.3e-05 || div_ratio: 5.5e-05 || lambda_div: 1.20e-05
+train: acc: 0.8991 || macc: 0.8916
+val:   acc: 0.8692 || macc: 0.8473
+duration: 48.08672213554382
+epoch 97:
+loss: 1.3196 || main_loss: 1.3195 || raw_div_loss: 6.17596 || div_term: 7.8e-05 || div_ratio: 5.9e-05 || lambda_div: 1.26e-05
+train: acc: 0.8969 || macc: 0.8869
+val:   acc: 0.8775 || macc: 0.8693
+duration: 46.8295841217041
+epoch 98:
+loss: 1.3161 || main_loss: 1.316 || raw_div_loss: 5.608958 || div_term: 7.4e-05 || div_ratio: 5.6e-05 || lambda_div: 1.31e-05
+train: acc: 0.9004 || macc: 0.8937
+val:   acc: 0.8584 || macc: 0.8415
+duration: 48.15182828903198
+epoch 99:
+loss: 1.3217 || main_loss: 1.3216 || raw_div_loss: 5.584804 || div_term: 7.7e-05 || div_ratio: 5.8e-05 || lambda_div: 1.37e-05
+train: acc: 0.8991 || macc: 0.8906
+val:   acc: 0.8727 || macc: 0.8583
+duration: 46.74359679222107
+epoch 100:
+loss: 1.3219 || main_loss: 1.3219 || raw_div_loss: 4.921172 || div_term: 7e-05 || div_ratio: 5.3e-05 || lambda_div: 1.43e-05
+train: acc: 0.8968 || macc: 0.8894
+val:   acc: 0.8758 || macc: 0.858
+duration: 47.41051745414734
+epoch 101:
+loss: 1.3122 || main_loss: 1.3122 || raw_div_loss: 4.85648 || div_term: 7.2e-05 || div_ratio: 5.5e-05 || lambda_div: 1.49e-05
+train: acc: 0.9026 || macc: 0.8963
+val:   acc: 0.8779 || macc: 0.8621
+duration: 46.908170223236084
+epoch 102:
+loss: 1.3081 || main_loss: 1.308 || raw_div_loss: 4.971361 || div_term: 7.7e-05 || div_ratio: 5.9e-05 || lambda_div: 1.54e-05
+train: acc: 0.9042 || macc: 0.898
+val:   acc: 0.8744 || macc: 0.8715
+duration: 48.04994535446167
+epoch 103:
+loss: 1.3095 || main_loss: 1.3094 || raw_div_loss: 5.115055 || div_term: 8.2e-05 || div_ratio: 6.3e-05 || lambda_div: 1.60e-05
+train: acc: 0.907 || macc: 0.8994
+val:   acc: 0.8702 || macc: 0.8445
+duration: 47.82621788978577
+epoch 104:
+loss: 1.3076 || main_loss: 1.3075 || raw_div_loss: 5.208676 || div_term: 8.6e-05 || div_ratio: 6.6e-05 || lambda_div: 1.66e-05
+train: acc: 0.909 || macc: 0.9023
+val:   acc: 0.8695 || macc: 0.8521
+duration: 47.50662589073181
+epoch 105:
+loss: 1.3166 || main_loss: 1.3165 || raw_div_loss: 5.297024 || div_term: 9.1e-05 || div_ratio: 6.9e-05 || lambda_div: 1.71e-05
+train: acc: 0.9042 || macc: 0.8999
+val:   acc: 0.8817 || macc: 0.8645
+duration: 47.59453797340393
+epoch 106:
+loss: 1.3116 || main_loss: 1.3115 || raw_div_loss: 5.536764 || div_term: 9.8e-05 || div_ratio: 7.5e-05 || lambda_div: 1.77e-05
+train: acc: 0.9017 || macc: 0.8937
+val:   acc: 0.8692 || macc: 0.8474
+duration: 47.80249857902527
+epoch 107:
+loss: 1.3046 || main_loss: 1.3045 || raw_div_loss: 5.743154 || div_term: 0.000105 || div_ratio: 8.1e-05 || lambda_div: 1.83e-05
+train: acc: 0.9069 || macc: 0.9015
+val:   acc: 0.8872 || macc: 0.8768
+duration: 47.320974588394165
+new best!
+epoch 108:
+loss: 1.3067 || main_loss: 1.3066 || raw_div_loss: 5.65625 || div_term: 0.000107 || div_ratio: 8.2e-05 || lambda_div: 1.89e-05
+train: acc: 0.9069 || macc: 0.899
+val:   acc: 0.8619 || macc: 0.8448
+duration: 47.762688636779785
+epoch 109:
+loss: 1.2982 || main_loss: 1.298 || raw_div_loss: 5.460284 || div_term: 0.000106 || div_ratio: 8.2e-05 || lambda_div: 1.94e-05
+train: acc: 0.9091 || macc: 0.9037
+val:   acc: 0.8744 || macc: 0.8652
+duration: 48.38010597229004
+epoch 110:
+loss: 1.299 || main_loss: 1.2989 || raw_div_loss: 5.698519 || div_term: 0.000114 || div_ratio: 8.8e-05 || lambda_div: 2.00e-05
+train: acc: 0.9085 || macc: 0.9015
+val:   acc: 0.872 || macc: 0.8493
+duration: 47.66139483451843
+epoch 111:
+loss: 1.2928 || main_loss: 1.2927 || raw_div_loss: 5.894572 || div_term: 0.000121 || div_ratio: 9.4e-05 || lambda_div: 2.06e-05
+train: acc: 0.9137 || macc: 0.9087
+val:   acc: 0.8692 || macc: 0.8544
+duration: 47.43701171875
+epoch 112:
+loss: 1.2945 || main_loss: 1.2944 || raw_div_loss: 6.014272 || div_term: 0.000127 || div_ratio: 9.8e-05 || lambda_div: 2.11e-05
+train: acc: 0.9114 || macc: 0.9057
+val:   acc: 0.881 || macc: 0.8709
+duration: 46.752196311950684
+epoch 113:
+loss: 1.2891 || main_loss: 1.289 || raw_div_loss: 5.700655 || div_term: 0.000124 || div_ratio: 9.6e-05 || lambda_div: 2.17e-05
+train: acc: 0.9135 || macc: 0.9097
+val:   acc: 0.89 || macc: 0.8756
+duration: 47.575448751449585
+new best!
+epoch 114:
+loss: 1.2936 || main_loss: 1.2935 || raw_div_loss: 5.860647 || div_term: 0.000131 || div_ratio: 0.000101 || lambda_div: 2.23e-05
+train: acc: 0.9086 || macc: 0.9023
+val:   acc: 0.8758 || macc: 0.8605
+duration: 47.965184926986694
+epoch 115:
+loss: 1.2964 || main_loss: 1.2963 || raw_div_loss: 6.081934 || div_term: 0.000139 || div_ratio: 0.000108 || lambda_div: 2.29e-05
+train: acc: 0.9075 || macc: 0.9046
+val:   acc: 0.873 || macc: 0.8501
+duration: 47.52341890335083
+epoch 116:
+loss: 1.292 || main_loss: 1.2919 || raw_div_loss: 5.542383 || div_term: 0.00013 || div_ratio: 0.000101 || lambda_div: 2.34e-05
+train: acc: 0.9142 || macc: 0.909
+val:   acc: 0.8688 || macc: 0.8456
+duration: 48.52192759513855
+epoch 117:
+loss: 1.2866 || main_loss: 1.2865 || raw_div_loss: 5.208413 || div_term: 0.000125 || div_ratio: 9.7e-05 || lambda_div: 2.40e-05
+train: acc: 0.914 || macc: 0.908
+val:   acc: 0.8886 || macc: 0.8831
+duration: 47.68276333808899
+epoch 118:
+loss: 1.2946 || main_loss: 1.2944 || raw_div_loss: 5.017433 || div_term: 0.000123 || div_ratio: 9.6e-05 || lambda_div: 2.46e-05
+train: acc: 0.9112 || macc: 0.9046
+val:   acc: 0.8803 || macc: 0.8715
+duration: 47.99792218208313
+epoch 119:
+loss: 1.2769 || main_loss: 1.2768 || raw_div_loss: 4.813583 || div_term: 0.000121 || div_ratio: 9.5e-05 || lambda_div: 2.51e-05
+train: acc: 0.9169 || macc: 0.9109
+val:   acc: 0.8779 || macc: 0.8658
+duration: 48.45182943344116
+epoch 120:
+loss: 1.2869 || main_loss: 1.2868 || raw_div_loss: 4.809306 || div_term: 0.000124 || div_ratio: 9.6e-05 || lambda_div: 2.57e-05
+train: acc: 0.912 || macc: 0.9078
+val:   acc: 0.8751 || macc: 0.8672
+duration: 47.742799043655396
+epoch 121:
+loss: 1.282 || main_loss: 1.2819 || raw_div_loss: 4.793672 || div_term: 0.000126 || div_ratio: 9.9e-05 || lambda_div: 2.63e-05
+train: acc: 0.9163 || macc: 0.9116
+val:   acc: 0.8872 || macc: 0.8752
+duration: 47.95439553260803
+epoch 122:
+loss: 1.2789 || main_loss: 1.2787 || raw_div_loss: 4.747378 || div_term: 0.000128 || div_ratio: 0.0001 || lambda_div: 2.69e-05
+train: acc: 0.9203 || macc: 0.916
+val:   acc: 0.865 || macc: 0.8421
+duration: 48.45222592353821
+epoch 123:
+loss: 1.2809 || main_loss: 1.2808 || raw_div_loss: 4.857104 || div_term: 0.000133 || div_ratio: 0.000104 || lambda_div: 2.74e-05
+train: acc: 0.9175 || macc: 0.9157
+val:   acc: 0.8765 || macc: 0.8508
+duration: 47.240687131881714
+epoch 124:
+loss: 1.28 || main_loss: 1.2799 || raw_div_loss: 4.955204 || div_term: 0.000139 || div_ratio: 0.000109 || lambda_div: 2.80e-05
+train: acc: 0.9169 || macc: 0.9139
+val:   acc: 0.8793 || macc: 0.8693
+duration: 47.89209794998169
+epoch 125:
+loss: 1.2784 || main_loss: 1.2783 || raw_div_loss: 4.937912 || div_term: 0.000141 || div_ratio: 0.000111 || lambda_div: 2.86e-05
+train: acc: 0.9202 || macc: 0.914
+val:   acc: 0.8751 || macc: 0.8573
+duration: 48.11941719055176
+epoch 126:
+loss: 1.2772 || main_loss: 1.2771 || raw_div_loss: 5.158705 || div_term: 0.00015 || div_ratio: 0.000118 || lambda_div: 2.91e-05
+train: acc: 0.9165 || macc: 0.9108
+val:   acc: 0.8786 || macc: 0.8576
+duration: 47.615506410598755
+epoch 127:
+loss: 1.2748 || main_loss: 1.2746 || raw_div_loss: 5.442944 || div_term: 0.000162 || div_ratio: 0.000127 || lambda_div: 2.97e-05
+train: acc: 0.919 || macc: 0.915
+val:   acc: 0.8827 || macc: 0.8694
+duration: 48.00714874267578
+epoch 128:
+loss: 1.2751 || main_loss: 1.275 || raw_div_loss: 5.440203 || div_term: 0.000165 || div_ratio: 0.00013 || lambda_div: 3.03e-05
+train: acc: 0.9198 || macc: 0.9136
+val:   acc: 0.874 || macc: 0.8591
+duration: 48.012365102767944
+epoch 129:
+loss: 1.2803 || main_loss: 1.2801 || raw_div_loss: 5.017532 || div_term: 0.000155 || div_ratio: 0.000121 || lambda_div: 3.09e-05
+train: acc: 0.9175 || macc: 0.9107
+val:   acc: 0.8831 || macc: 0.8736
+duration: 47.02183175086975
+epoch 130:
+loss: 1.2725 || main_loss: 1.2724 || raw_div_loss: 4.934714 || div_term: 0.000155 || div_ratio: 0.000122 || lambda_div: 3.14e-05
+train: acc: 0.924 || macc: 0.9195
+val:   acc: 0.8775 || macc: 0.8673
+duration: 47.968873500823975
+epoch 131:
+loss: 1.2735 || main_loss: 1.2733 || raw_div_loss: 4.926386 || div_term: 0.000158 || div_ratio: 0.000124 || lambda_div: 3.20e-05
+train: acc: 0.9229 || macc: 0.9185
+val:   acc: 0.8872 || macc: 0.8808
+duration: 47.98310923576355
+epoch 132:
+loss: 1.2754 || main_loss: 1.2753 || raw_div_loss: 4.906963 || div_term: 0.00016 || div_ratio: 0.000126 || lambda_div: 3.26e-05
+train: acc: 0.9206 || macc: 0.9138
+val:   acc: 0.8786 || macc: 0.8636
+duration: 47.956098318099976
+epoch 133:
+loss: 1.2712 || main_loss: 1.271 || raw_div_loss: 5.05686 || div_term: 0.000168 || div_ratio: 0.000132 || lambda_div: 3.31e-05
+train: acc: 0.9175 || macc: 0.9143
+val:   acc: 0.8765 || macc: 0.8595
+duration: 47.73311376571655
+epoch 134:
+loss: 1.2641 || main_loss: 1.2639 || raw_div_loss: 5.2806 || div_term: 0.000178 || div_ratio: 0.000141 || lambda_div: 3.37e-05
+train: acc: 0.9267 || macc: 0.9243
+val:   acc: 0.8848 || macc: 0.8659
+duration: 48.27782106399536
+epoch 135:
+loss: 1.2633 || main_loss: 1.2631 || raw_div_loss: 5.412456 || div_term: 0.000186 || div_ratio: 0.000147 || lambda_div: 3.43e-05
+train: acc: 0.9225 || macc: 0.9181
+val:   acc: 0.8799 || macc: 0.8698
+duration: 47.74806761741638
+epoch 136:
+loss: 1.2676 || main_loss: 1.2674 || raw_div_loss: 5.395179 || div_term: 0.000188 || div_ratio: 0.000149 || lambda_div: 3.49e-05
+train: acc: 0.9189 || macc: 0.9143
+val:   acc: 0.8876 || macc: 0.8729
+duration: 47.856138944625854
+epoch 137:
+loss: 1.2651 || main_loss: 1.2649 || raw_div_loss: 5.406686 || div_term: 0.000192 || div_ratio: 0.000152 || lambda_div: 3.54e-05
+train: acc: 0.9263 || macc: 0.9218
+val:   acc: 0.8848 || macc: 0.8711
+duration: 47.96312403678894
+epoch 138:
+loss: 1.2701 || main_loss: 1.2699 || raw_div_loss: 5.381043 || div_term: 0.000194 || div_ratio: 0.000153 || lambda_div: 3.60e-05
+train: acc: 0.9202 || macc: 0.9143
+val:   acc: 0.8768 || macc: 0.8623
+duration: 47.88040900230408
+epoch 139:
+loss: 1.261 || main_loss: 1.2608 || raw_div_loss: 5.352653 || div_term: 0.000196 || div_ratio: 0.000156 || lambda_div: 3.66e-05
+train: acc: 0.9261 || macc: 0.9221
+val:   acc: 0.8942 || macc: 0.8749
+duration: 46.95705461502075
+new best!
+epoch 140:
+loss: 1.2646 || main_loss: 1.2644 || raw_div_loss: 5.268268 || div_term: 0.000196 || div_ratio: 0.000155 || lambda_div: 3.71e-05
+train: acc: 0.9218 || macc: 0.9193
+val:   acc: 0.8831 || macc: 0.8684
+duration: 47.03074026107788
+epoch 141:
+loss: 1.266 || main_loss: 1.2658 || raw_div_loss: 5.400461 || div_term: 0.000204 || div_ratio: 0.000161 || lambda_div: 3.77e-05
+train: acc: 0.9214 || macc: 0.9175
+val:   acc: 0.8831 || macc: 0.8727
+duration: 47.21338224411011
+epoch 142:
+loss: 1.2675 || main_loss: 1.2673 || raw_div_loss: 5.476776 || div_term: 0.00021 || div_ratio: 0.000166 || lambda_div: 3.83e-05
+train: acc: 0.9223 || macc: 0.9179
+val:   acc: 0.8758 || macc: 0.8577
+duration: 48.019707441329956
+epoch 143:
+loss: 1.2562 || main_loss: 1.256 || raw_div_loss: 5.49537 || div_term: 0.000214 || div_ratio: 0.00017 || lambda_div: 3.89e-05
+train: acc: 0.927 || macc: 0.9232
+val:   acc: 0.8865 || macc: 0.8709
+duration: 48.04526114463806
+epoch 144:
+loss: 1.2595 || main_loss: 1.2593 || raw_div_loss: 5.433146 || div_term: 0.000214 || div_ratio: 0.00017 || lambda_div: 3.94e-05
+train: acc: 0.9255 || macc: 0.921
+val:   acc: 0.8855 || macc: 0.8684
+duration: 47.72559452056885
+epoch 145:
+loss: 1.2535 || main_loss: 1.2533 || raw_div_loss: 5.48012 || div_term: 0.000219 || div_ratio: 0.000175 || lambda_div: 4.00e-05
+train: acc: 0.9271 || macc: 0.9246
+val:   acc: 0.8831 || macc: 0.8658
+duration: 47.795477867126465
+epoch 146:
+loss: 1.2578 || main_loss: 1.2576 || raw_div_loss: 5.595494 || div_term: 0.000227 || div_ratio: 0.000181 || lambda_div: 4.06e-05
+train: acc: 0.9247 || macc: 0.9188
+val:   acc: 0.8834 || macc: 0.8672
+duration: 47.52606725692749
+epoch 147:
+loss: 1.2532 || main_loss: 1.253 || raw_div_loss: 5.452937 || div_term: 0.000224 || div_ratio: 0.000179 || lambda_div: 4.11e-05
+train: acc: 0.9268 || macc: 0.9236
+val:   acc: 0.8893 || macc: 0.878
+duration: 47.82276177406311
+epoch 148:
+loss: 1.2523 || main_loss: 1.252 || raw_div_loss: 5.520662 || div_term: 0.00023 || div_ratio: 0.000184 || lambda_div: 4.17e-05
+train: acc: 0.9278 || macc: 0.9245
+val:   acc: 0.8858 || macc: 0.8645
+duration: 47.99442958831787
+epoch 149:
+loss: 1.2582 || main_loss: 1.258 || raw_div_loss: 5.373464 || div_term: 0.000227 || div_ratio: 0.000181 || lambda_div: 4.23e-05
+train: acc: 0.9232 || macc: 0.9188
+val:   acc: 0.8827 || macc: 0.8689
+duration: 47.83446907997131
+epoch 150:
+loss: 1.2521 || main_loss: 1.2519 || raw_div_loss: 5.174978 || div_term: 0.000222 || div_ratio: 0.000178 || lambda_div: 4.29e-05
+train: acc: 0.9297 || macc: 0.9258
+val:   acc: 0.8987 || macc: 0.8929
+duration: 47.91099166870117
+new best!
+epoch 151:
+loss: 1.2491 || main_loss: 1.2489 || raw_div_loss: 5.19844 || div_term: 0.000226 || div_ratio: 0.000181 || lambda_div: 4.34e-05
+train: acc: 0.9262 || macc: 0.923
+val:   acc: 0.8904 || macc: 0.8821
+duration: 47.49753212928772
+epoch 152:
+loss: 1.2465 || main_loss: 1.2462 || raw_div_loss: 5.124259 || div_term: 0.000225 || div_ratio: 0.000181 || lambda_div: 4.40e-05
+train: acc: 0.9314 || macc: 0.9267
+val:   acc: 0.8959 || macc: 0.8901
+duration: 47.28351068496704
+epoch 153:
+loss: 1.2442 || main_loss: 1.244 || raw_div_loss: 5.092713 || div_term: 0.000227 || div_ratio: 0.000183 || lambda_div: 4.46e-05
+train: acc: 0.9306 || macc: 0.9274
+val:   acc: 0.8876 || macc: 0.877
+duration: 47.93023467063904
+epoch 154:
+loss: 1.2436 || main_loss: 1.2434 || raw_div_loss: 4.982838 || div_term: 0.000225 || div_ratio: 0.000181 || lambda_div: 4.51e-05
+train: acc: 0.9326 || macc: 0.9295
+val:   acc: 0.8813 || macc: 0.8637
+duration: 47.881426095962524
+epoch 155:
+loss: 1.2459 || main_loss: 1.2457 || raw_div_loss: 5.138252 || div_term: 0.000235 || div_ratio: 0.000189 || lambda_div: 4.57e-05
+train: acc: 0.93 || macc: 0.9253
+val:   acc: 0.8851 || macc: 0.8681
+duration: 48.262123823165894
+epoch 156:
+loss: 1.2522 || main_loss: 1.2519 || raw_div_loss: 5.103701 || div_term: 0.000236 || div_ratio: 0.000189 || lambda_div: 4.63e-05
+train: acc: 0.9266 || macc: 0.9224
+val:   acc: 0.8945 || macc: 0.8802
+duration: 47.727678060531616
+epoch 157:
+loss: 1.2394 || main_loss: 1.2392 || raw_div_loss: 5.075494 || div_term: 0.000238 || div_ratio: 0.000192 || lambda_div: 4.69e-05
+train: acc: 0.9331 || macc: 0.9292
+val:   acc: 0.8893 || macc: 0.8761
+duration: 48.01490354537964
+epoch 158:
+loss: 1.2393 || main_loss: 1.2391 || raw_div_loss: 5.138545 || div_term: 0.000244 || div_ratio: 0.000197 || lambda_div: 4.74e-05
+train: acc: 0.9337 || macc: 0.9285
+val:   acc: 0.8956 || macc: 0.8803
+duration: 47.88368010520935
+epoch 159:
+loss: 1.2406 || main_loss: 1.2404 || raw_div_loss: 5.203789 || div_term: 0.00025 || div_ratio: 0.000202 || lambda_div: 4.80e-05
+train: acc: 0.9364 || macc: 0.9355
+val:   acc: 0.8827 || macc: 0.8648
+duration: 48.005916118621826
+epoch 160:
+loss: 1.2386 || main_loss: 1.2383 || raw_div_loss: 5.167563 || div_term: 0.000251 || div_ratio: 0.000203 || lambda_div: 4.86e-05
+train: acc: 0.9349 || macc: 0.9303
+val:   acc: 0.8917 || macc: 0.8793
+duration: 47.97436189651489
+epoch 161:
+loss: 1.2414 || main_loss: 1.2411 || raw_div_loss: 5.193362 || div_term: 0.000255 || div_ratio: 0.000206 || lambda_div: 4.91e-05
+train: acc: 0.9316 || macc: 0.9278
+val:   acc: 0.8879 || macc: 0.8779
+duration: 47.65100836753845
+epoch 162:
+loss: 1.2372 || main_loss: 1.237 || raw_div_loss: 5.209328 || div_term: 0.000259 || div_ratio: 0.00021 || lambda_div: 4.97e-05
+train: acc: 0.9319 || macc: 0.9286
+val:   acc: 0.899 || macc: 0.8893
+duration: 48.40810227394104
+new best!
+epoch 163:
+loss: 1.2357 || main_loss: 1.2354 || raw_div_loss: 5.342561 || div_term: 0.000269 || div_ratio: 0.000218 || lambda_div: 5.03e-05
+train: acc: 0.9345 || macc: 0.9286
+val:   acc: 0.8956 || macc: 0.8856
+duration: 48.0792772769928
+epoch 164:
+loss: 1.2404 || main_loss: 1.2401 || raw_div_loss: 5.234808 || div_term: 0.000266 || div_ratio: 0.000215 || lambda_div: 5.09e-05
+train: acc: 0.9323 || macc: 0.9298
+val:   acc: 0.8886 || macc: 0.8814
+duration: 47.97743225097656
+epoch 165:
+loss: 1.2405 || main_loss: 1.2402 || raw_div_loss: 5.339894 || div_term: 0.000275 || div_ratio: 0.000222 || lambda_div: 5.14e-05
+train: acc: 0.9335 || macc: 0.9305
+val:   acc: 0.8938 || macc: 0.8818
+duration: 48.06989622116089
+epoch 166:
+loss: 1.2352 || main_loss: 1.235 || raw_div_loss: 5.284893 || div_term: 0.000275 || div_ratio: 0.000223 || lambda_div: 5.20e-05
+train: acc: 0.9313 || macc: 0.9295
+val:   acc: 0.8855 || macc: 0.8736
+duration: 47.94245529174805
+epoch 167:
+loss: 1.2318 || main_loss: 1.2315 || raw_div_loss: 5.238788 || div_term: 0.000275 || div_ratio: 0.000224 || lambda_div: 5.26e-05
+train: acc: 0.9361 || macc: 0.9348
+val:   acc: 0.898 || macc: 0.8864
+duration: 48.179853677749634
+epoch 168:
+loss: 1.229 || main_loss: 1.2288 || raw_div_loss: 5.214964 || div_term: 0.000277 || div_ratio: 0.000226 || lambda_div: 5.31e-05
+train: acc: 0.94 || macc: 0.9384
+val:   acc: 0.8876 || macc: 0.8723
+duration: 48.053613901138306
+epoch 169:
+loss: 1.2241 || main_loss: 1.2238 || raw_div_loss: 5.079443 || div_term: 0.000273 || div_ratio: 0.000223 || lambda_div: 5.37e-05
+train: acc: 0.9377 || macc: 0.9334
+val:   acc: 0.9011 || macc: 0.8956
+duration: 48.158592224121094
+new best!
+epoch 170:
+loss: 1.2254 || main_loss: 1.2251 || raw_div_loss: 5.067232 || div_term: 0.000275 || div_ratio: 0.000225 || lambda_div: 5.43e-05
+train: acc: 0.9427 || macc: 0.9391
+val:   acc: 0.8973 || macc: 0.89
+duration: 48.169442653656006
+epoch 171:
+loss: 1.2335 || main_loss: 1.2332 || raw_div_loss: 4.984324 || div_term: 0.000273 || div_ratio: 0.000222 || lambda_div: 5.49e-05
+train: acc: 0.9337 || macc: 0.929
+val:   acc: 0.8904 || macc: 0.8815
+duration: 47.77356767654419
+epoch 172:
+loss: 1.2258 || main_loss: 1.2255 || raw_div_loss: 5.044833 || div_term: 0.00028 || div_ratio: 0.000229 || lambda_div: 5.54e-05
+train: acc: 0.9353 || macc: 0.9325
+val:   acc: 0.8855 || macc: 0.8696
+duration: 47.86679673194885
+epoch 173:
+loss: 1.2255 || main_loss: 1.2252 || raw_div_loss: 5.121846 || div_term: 0.000287 || div_ratio: 0.000235 || lambda_div: 5.60e-05
+train: acc: 0.9381 || macc: 0.935
+val:   acc: 0.8845 || macc: 0.8662
+duration: 48.02342748641968
+epoch 174:
+loss: 1.2249 || main_loss: 1.2246 || raw_div_loss: 5.189329 || div_term: 0.000294 || div_ratio: 0.00024 || lambda_div: 5.66e-05
+train: acc: 0.9359 || macc: 0.9353
+val:   acc: 0.8921 || macc: 0.8878
+duration: 47.38734221458435
+epoch 175:
+loss: 1.2143 || main_loss: 1.214 || raw_div_loss: 5.084267 || div_term: 0.000291 || div_ratio: 0.00024 || lambda_div: 5.71e-05
+train: acc: 0.9456 || macc: 0.9452
+val:   acc: 0.9015 || macc: 0.8941
+duration: 48.16694951057434
+new best!
+epoch 176:
+loss: 1.2223 || main_loss: 1.2221 || raw_div_loss: 4.954913 || div_term: 0.000286 || div_ratio: 0.000235 || lambda_div: 5.77e-05
+train: acc: 0.9394 || macc: 0.9375
+val:   acc: 0.8928 || macc: 0.8806
+duration: 47.863288164138794
+epoch 177:
+loss: 1.2225 || main_loss: 1.2222 || raw_div_loss: 5.00106 || div_term: 0.000291 || div_ratio: 0.000239 || lambda_div: 5.83e-05
+train: acc: 0.9415 || macc: 0.9392
+val:   acc: 0.8917 || macc: 0.8859
+duration: 48.08921957015991
+epoch 178:
+loss: 1.2201 || main_loss: 1.2198 || raw_div_loss: 4.988996 || div_term: 0.000294 || div_ratio: 0.000241 || lambda_div: 5.89e-05
+train: acc: 0.9428 || macc: 0.9421
+val:   acc: 0.8963 || macc: 0.8853
+duration: 48.05248403549194
+epoch 179:
+loss: 1.22 || main_loss: 1.2197 || raw_div_loss: 4.996009 || div_term: 0.000297 || div_ratio: 0.000244 || lambda_div: 5.94e-05
+train: acc: 0.9393 || macc: 0.9364
+val:   acc: 0.8938 || macc: 0.8828
+duration: 47.717222452163696
+epoch 180:
+loss: 1.2161 || main_loss: 1.2158 || raw_div_loss: 5.064926 || div_term: 0.000304 || div_ratio: 0.00025 || lambda_div: 6.00e-05
+train: acc: 0.9409 || macc: 0.9384
+val:   acc: 0.8987 || macc: 0.8891
+duration: 47.70311117172241
+epoch 181:
+loss: 1.2143 || main_loss: 1.214 || raw_div_loss: 5.147908 || div_term: 0.000312 || div_ratio: 0.000257 || lambda_div: 6.06e-05
+train: acc: 0.9442 || macc: 0.9394
+val:   acc: 0.891 || macc: 0.8792
+duration: 48.18473815917969
+epoch 182:
+loss: 1.2205 || main_loss: 1.2202 || raw_div_loss: 5.157075 || div_term: 0.000315 || div_ratio: 0.000259 || lambda_div: 6.11e-05
+train: acc: 0.9425 || macc: 0.941
+val:   acc: 0.8897 || macc: 0.8778
+duration: 47.83442711830139
+epoch 183:
+loss: 1.2139 || main_loss: 1.2136 || raw_div_loss: 5.020517 || div_term: 0.00031 || div_ratio: 0.000256 || lambda_div: 6.17e-05
+train: acc: 0.942 || macc: 0.9393
+val:   acc: 0.889 || macc: 0.8779
+duration: 47.96618175506592
+epoch 184:
+loss: 1.2192 || main_loss: 1.2189 || raw_div_loss: 4.982392 || div_term: 0.00031 || div_ratio: 0.000255 || lambda_div: 6.23e-05
+train: acc: 0.9425 || macc: 0.9404
+val:   acc: 0.898 || macc: 0.8891
+duration: 47.57057213783264
+epoch 185:
+loss: 1.2135 || main_loss: 1.2132 || raw_div_loss: 4.949739 || div_term: 0.000311 || div_ratio: 0.000257 || lambda_div: 6.29e-05
+train: acc: 0.9458 || macc: 0.9448
+val:   acc: 0.9028 || macc: 0.8905
+duration: 47.9677791595459
+new best!
+epoch 186:
+loss: 1.2172 || main_loss: 1.2169 || raw_div_loss: 4.941776 || div_term: 0.000313 || div_ratio: 0.000258 || lambda_div: 6.34e-05
+train: acc: 0.9398 || macc: 0.937
+val:   acc: 0.889 || macc: 0.8797
+duration: 47.70681190490723
+epoch 187:
+loss: 1.2115 || main_loss: 1.2111 || raw_div_loss: 4.922944 || div_term: 0.000315 || div_ratio: 0.000261 || lambda_div: 6.40e-05
+train: acc: 0.9438 || macc: 0.9399
+val:   acc: 0.9022 || macc: 0.8957
+duration: 48.117756605148315
+epoch 188:
+loss: 1.2123 || main_loss: 1.212 || raw_div_loss: 4.872017 || div_term: 0.000315 || div_ratio: 0.00026 || lambda_div: 6.46e-05
+train: acc: 0.942 || macc: 0.9404
+val:   acc: 0.8966 || macc: 0.8874
+duration: 47.69108581542969
+epoch 189:
+loss: 1.2102 || main_loss: 1.2099 || raw_div_loss: 4.913881 || div_term: 0.00032 || div_ratio: 0.000265 || lambda_div: 6.51e-05
+train: acc: 0.9418 || macc: 0.9407
+val:   acc: 0.8976 || macc: 0.8932
+duration: 47.60328269004822
+epoch 190:
+loss: 1.2081 || main_loss: 1.2078 || raw_div_loss: 4.940642 || div_term: 0.000325 || div_ratio: 0.000269 || lambda_div: 6.57e-05
+train: acc: 0.9444 || macc: 0.9413
+val:   acc: 0.8956 || macc: 0.884
+duration: 47.8344566822052
+epoch 191:
+loss: 1.2108 || main_loss: 1.2104 || raw_div_loss: 5.014257 || div_term: 0.000332 || div_ratio: 0.000275 || lambda_div: 6.63e-05
+train: acc: 0.9429 || macc: 0.9373
+val:   acc: 0.8959 || macc: 0.8847
+duration: 47.582953453063965
+epoch 192:
+loss: 1.2112 || main_loss: 1.2109 || raw_div_loss: 5.021483 || div_term: 0.000336 || div_ratio: 0.000278 || lambda_div: 6.69e-05
+train: acc: 0.9427 || macc: 0.941
+val:   acc: 0.8959 || macc: 0.8842
+duration: 47.85582089424133
+epoch 193:
+loss: 1.2081 || main_loss: 1.2078 || raw_div_loss: 5.019722 || div_term: 0.000338 || div_ratio: 0.000281 || lambda_div: 6.74e-05
+train: acc: 0.9479 || macc: 0.9458
+val:   acc: 0.8976 || macc: 0.887
+duration: 47.9278039932251
+epoch 194:
+loss: 1.2108 || main_loss: 1.2105 || raw_div_loss: 4.993066 || div_term: 0.00034 || div_ratio: 0.000281 || lambda_div: 6.80e-05
+train: acc: 0.9422 || macc: 0.9386
+val:   acc: 0.898 || macc: 0.8875
+duration: 47.59205889701843
+epoch 195:
+loss: 1.2093 || main_loss: 1.209 || raw_div_loss: 4.939618 || div_term: 0.000339 || div_ratio: 0.000281 || lambda_div: 6.86e-05
+train: acc: 0.9415 || macc: 0.9383
+val:   acc: 0.8973 || macc: 0.8886
+duration: 47.78304982185364
+epoch 196:
+loss: 1.2058 || main_loss: 1.2055 || raw_div_loss: 4.938634 || div_term: 0.000341 || div_ratio: 0.000284 || lambda_div: 6.91e-05
+train: acc: 0.9441 || macc: 0.942
+val:   acc: 0.8949 || macc: 0.8834
+duration: 47.674254417419434
+epoch 197:
+loss: 1.203 || main_loss: 1.2026 || raw_div_loss: 4.876009 || div_term: 0.00034 || div_ratio: 0.000283 || lambda_div: 6.97e-05
+train: acc: 0.9453 || macc: 0.9419
+val:   acc: 0.898 || macc: 0.8832
+duration: 47.65111780166626
+epoch 198:
+loss: 1.2056 || main_loss: 1.2053 || raw_div_loss: 4.861522 || div_term: 0.000342 || div_ratio: 0.000284 || lambda_div: 7.03e-05
+train: acc: 0.9452 || macc: 0.9421
+val:   acc: 0.9046 || macc: 0.8962
+duration: 47.77099561691284
+new best!
+epoch 199:
+loss: 1.203 || main_loss: 1.2027 || raw_div_loss: 4.845749 || div_term: 0.000343 || div_ratio: 0.000286 || lambda_div: 7.09e-05
+train: acc: 0.9481 || macc: 0.9471
+val:   acc: 0.8994 || macc: 0.887
+duration: 47.56494903564453
+epoch 200:
+loss: 1.1985 || main_loss: 1.1982 || raw_div_loss: 4.855654 || div_term: 0.000347 || div_ratio: 0.00029 || lambda_div: 7.14e-05
+train: acc: 0.949 || macc: 0.9475
+val:   acc: 0.9039 || macc: 0.8948
+duration: 47.80697321891785
+epoch 201:
+loss: 1.1971 || main_loss: 1.1968 || raw_div_loss: 4.837334 || div_term: 0.000348 || div_ratio: 0.000292 || lambda_div: 7.20e-05
+train: acc: 0.9468 || macc: 0.9449
+val:   acc: 0.9004 || macc: 0.8908
+duration: 48.26243853569031
+epoch 202:
+loss: 1.2019 || main_loss: 1.2015 || raw_div_loss: 4.873268 || div_term: 0.000354 || div_ratio: 0.000295 || lambda_div: 7.26e-05
+train: acc: 0.946 || macc: 0.9448
+val:   acc: 0.8983 || macc: 0.8872
+duration: 47.66830134391785
+epoch 203:
+loss: 1.2035 || main_loss: 1.2032 || raw_div_loss: 4.862022 || div_term: 0.000356 || div_ratio: 0.000296 || lambda_div: 7.31e-05
+train: acc: 0.9478 || macc: 0.9465
+val:   acc: 0.8997 || macc: 0.8871
+duration: 47.85997939109802
+epoch 204:
+loss: 1.1996 || main_loss: 1.1992 || raw_div_loss: 4.823564 || div_term: 0.000356 || div_ratio: 0.000297 || lambda_div: 7.37e-05
+train: acc: 0.9458 || macc: 0.9449
+val:   acc: 0.9022 || macc: 0.8935
+duration: 47.96065020561218
+epoch 205:
+loss: 1.1953 || main_loss: 1.1949 || raw_div_loss: 4.792916 || div_term: 0.000356 || div_ratio: 0.000298 || lambda_div: 7.43e-05
+train: acc: 0.9463 || macc: 0.9433
+val:   acc: 0.8994 || macc: 0.8894
+duration: 47.88478636741638
+epoch 206:
+loss: 1.1965 || main_loss: 1.1961 || raw_div_loss: 4.752327 || div_term: 0.000356 || div_ratio: 0.000298 || lambda_div: 7.49e-05
+train: acc: 0.9504 || macc: 0.9484
+val:   acc: 0.8987 || macc: 0.8897
+duration: 47.63197731971741
+epoch 207:
+loss: 1.198 || main_loss: 1.1976 || raw_div_loss: 4.760258 || div_term: 0.000359 || div_ratio: 0.0003 || lambda_div: 7.54e-05
+train: acc: 0.9471 || macc: 0.9463
+val:   acc: 0.9022 || macc: 0.8916
+duration: 47.87649941444397
+epoch 208:
+loss: 1.1972 || main_loss: 1.1969 || raw_div_loss: 4.724535 || div_term: 0.000359 || div_ratio: 0.000301 || lambda_div: 7.60e-05
+train: acc: 0.947 || macc: 0.9449
+val:   acc: 0.898 || macc: 0.8876
+duration: 47.62006330490112
+epoch 209:
+loss: 1.1948 || main_loss: 1.1944 || raw_div_loss: 4.71029 || div_term: 0.000361 || div_ratio: 0.000302 || lambda_div: 7.66e-05
+train: acc: 0.9496 || macc: 0.948
+val:   acc: 0.9028 || macc: 0.8945
+duration: 47.846100091934204
+epoch 210:
+loss: 1.1978 || main_loss: 1.1974 || raw_div_loss: 4.682555 || div_term: 0.000361 || div_ratio: 0.000302 || lambda_div: 7.71e-05
+train: acc: 0.9488 || macc: 0.9471
+val:   acc: 0.9056 || macc: 0.8984
+duration: 47.65425944328308
+new best!
+epoch 211:
+loss: 1.1959 || main_loss: 1.1956 || raw_div_loss: 4.652474 || div_term: 0.000362 || div_ratio: 0.000303 || lambda_div: 7.77e-05
+train: acc: 0.9522 || macc: 0.9494
+val:   acc: 0.8963 || macc: 0.8866
+duration: 47.907201290130615
+epoch 212:
+loss: 1.1958 || main_loss: 1.1954 || raw_div_loss: 4.599554 || div_term: 0.00036 || div_ratio: 0.000302 || lambda_div: 7.83e-05
+train: acc: 0.9474 || macc: 0.9471
+val:   acc: 0.9001 || macc: 0.892
+duration: 47.70947980880737
+epoch 213:
+loss: 1.1934 || main_loss: 1.1931 || raw_div_loss: 4.551636 || div_term: 0.000359 || div_ratio: 0.000301 || lambda_div: 7.89e-05
+train: acc: 0.9508 || macc: 0.9484
+val:   acc: 0.9022 || macc: 0.8938
+duration: 47.85932803153992
+epoch 214:
+loss: 1.1951 || main_loss: 1.1947 || raw_div_loss: 4.546062 || div_term: 0.000361 || div_ratio: 0.000303 || lambda_div: 7.94e-05
+train: acc: 0.949 || macc: 0.9479
+val:   acc: 0.8969 || macc: 0.8885
+duration: 47.43479037284851
+epoch 215:
+loss: 1.1944 || main_loss: 1.1941 || raw_div_loss: 4.541436 || div_term: 0.000363 || div_ratio: 0.000305 || lambda_div: 8.00e-05
+train: acc: 0.9491 || macc: 0.9453
+val:   acc: 0.9011 || macc: 0.8919
+duration: 48.08031678199768
+epoch 216:
+loss: 1.1887 || main_loss: 1.1883 || raw_div_loss: 4.558223 || div_term: 0.000367 || div_ratio: 0.00031 || lambda_div: 8.06e-05
+train: acc: 0.952 || macc: 0.9511
+val:   acc: 0.9028 || macc: 0.8975
+duration: 48.126118659973145
+epoch 217:
+loss: 1.1904 || main_loss: 1.19 || raw_div_loss: 4.589132 || div_term: 0.000372 || div_ratio: 0.000313 || lambda_div: 8.11e-05
+train: acc: 0.9523 || macc: 0.9491
+val:   acc: 0.9053 || macc: 0.898
+duration: 48.454286336898804
+epoch 218:
+loss: 1.1901 || main_loss: 1.1897 || raw_div_loss: 4.600255 || div_term: 0.000376 || div_ratio: 0.000317 || lambda_div: 8.17e-05
+train: acc: 0.9465 || macc: 0.9471
+val:   acc: 0.9053 || macc: 0.8979
+duration: 48.08208465576172
+epoch 219:
+loss: 1.1927 || main_loss: 1.1924 || raw_div_loss: 4.597938 || div_term: 0.000378 || div_ratio: 0.000318 || lambda_div: 8.23e-05
+train: acc: 0.9517 || macc: 0.9516
+val:   acc: 0.907 || macc: 0.8976
+duration: 47.58755111694336
+new best!
+epoch 220:
+loss: 1.1902 || main_loss: 1.1898 || raw_div_loss: 4.555419 || div_term: 0.000377 || div_ratio: 0.000318 || lambda_div: 8.29e-05
+train: acc: 0.9522 || macc: 0.9512
+val:   acc: 0.9032 || macc: 0.8943
+duration: 47.7241051197052
+epoch 221:
+loss: 1.1889 || main_loss: 1.1886 || raw_div_loss: 4.533036 || div_term: 0.000378 || div_ratio: 0.000319 || lambda_div: 8.34e-05
+train: acc: 0.9502 || macc: 0.9471
+val:   acc: 0.9008 || macc: 0.8901
+duration: 47.63210391998291
+epoch 222:
+loss: 1.1875 || main_loss: 1.1871 || raw_div_loss: 4.495438 || div_term: 0.000378 || div_ratio: 0.000319 || lambda_div: 8.40e-05
+train: acc: 0.9537 || macc: 0.9531
+val:   acc: 0.9032 || macc: 0.8932
+duration: 48.03407621383667
+epoch 223:
+loss: 1.1929 || main_loss: 1.1925 || raw_div_loss: 4.482976 || div_term: 0.000379 || div_ratio: 0.000319 || lambda_div: 8.46e-05
+train: acc: 0.9512 || macc: 0.9485
+val:   acc: 0.9022 || macc: 0.8947
+duration: 47.92653846740723
+epoch 224:
+loss: 1.1908 || main_loss: 1.1904 || raw_div_loss: 4.479488 || div_term: 0.000381 || div_ratio: 0.000321 || lambda_div: 8.51e-05
+train: acc: 0.9509 || macc: 0.9484
+val:   acc: 0.899 || macc: 0.889
+duration: 47.714229583740234
+epoch 225:
+loss: 1.1891 || main_loss: 1.1888 || raw_div_loss: 4.481689 || div_term: 0.000384 || div_ratio: 0.000324 || lambda_div: 8.57e-05
+train: acc: 0.9486 || macc: 0.9469
+val:   acc: 0.9008 || macc: 0.8929
+duration: 47.65393590927124
+epoch 226:
+loss: 1.1904 || main_loss: 1.19 || raw_div_loss: 4.485337 || div_term: 0.000387 || div_ratio: 0.000326 || lambda_div: 8.63e-05
+train: acc: 0.9539 || macc: 0.9523
+val:   acc: 0.9046 || macc: 0.8967
+duration: 48.1631920337677
+epoch 227:
+loss: 1.1822 || main_loss: 1.1818 || raw_div_loss: 4.48507 || div_term: 0.00039 || div_ratio: 0.00033 || lambda_div: 8.69e-05
+train: acc: 0.9566 || macc: 0.9549
+val:   acc: 0.9046 || macc: 0.8993
+duration: 48.04025220870972
+epoch 228:
+loss: 1.1873 || main_loss: 1.187 || raw_div_loss: 4.483247 || div_term: 0.000392 || div_ratio: 0.000331 || lambda_div: 8.74e-05
+train: acc: 0.952 || macc: 0.9484
+val:   acc: 0.9015 || macc: 0.8925
+duration: 47.90676546096802
+epoch 229:
+loss: 1.1898 || main_loss: 1.1894 || raw_div_loss: 4.491812 || div_term: 0.000395 || div_ratio: 0.000333 || lambda_div: 8.80e-05
+train: acc: 0.9525 || macc: 0.951
+val:   acc: 0.9025 || macc: 0.8952
+duration: 47.93110489845276
+epoch 230:
+loss: 1.1889 || main_loss: 1.1885 || raw_div_loss: 4.4703 || div_term: 0.000396 || div_ratio: 0.000334 || lambda_div: 8.86e-05
+train: acc: 0.9508 || macc: 0.948
+val:   acc: 0.9025 || macc: 0.8935
+duration: 48.585612297058105
+epoch 231:
+loss: 1.1908 || main_loss: 1.1904 || raw_div_loss: 4.463603 || div_term: 0.000398 || div_ratio: 0.000335 || lambda_div: 8.91e-05
+train: acc: 0.9534 || macc: 0.952
+val:   acc: 0.9032 || macc: 0.8923
+duration: 47.7096745967865
+epoch 232:
+loss: 1.1859 || main_loss: 1.1855 || raw_div_loss: 4.452906 || div_term: 0.000399 || div_ratio: 0.000338 || lambda_div: 8.97e-05
+train: acc: 0.9529 || macc: 0.9501
+val:   acc: 0.9022 || macc: 0.8953
+duration: 47.720377922058105
+epoch 233:
+loss: 1.1888 || main_loss: 1.1884 || raw_div_loss: 4.452411 || div_term: 0.000402 || div_ratio: 0.000339 || lambda_div: 9.03e-05
+train: acc: 0.9537 || macc: 0.952
+val:   acc: 0.9039 || macc: 0.8954
+duration: 47.66411542892456
+epoch 234:
+loss: 1.1834 || main_loss: 1.183 || raw_div_loss: 4.442677 || div_term: 0.000404 || div_ratio: 0.000342 || lambda_div: 9.09e-05
+train: acc: 0.9528 || macc: 0.9517
+val:   acc: 0.906 || macc: 0.8985
+duration: 47.93017292022705
+epoch 235:
+loss: 1.1853 || main_loss: 1.1849 || raw_div_loss: 4.444575 || div_term: 0.000406 || div_ratio: 0.000344 || lambda_div: 9.14e-05
+train: acc: 0.9537 || macc: 0.9506
+val:   acc: 0.9063 || macc: 0.8994
+duration: 47.94278073310852
+epoch 236:
+loss: 1.1853 || main_loss: 1.1849 || raw_div_loss: 4.438753 || div_term: 0.000408 || div_ratio: 0.000345 || lambda_div: 9.20e-05
+train: acc: 0.9517 || macc: 0.9511
+val:   acc: 0.906 || macc: 0.8972
+duration: 48.104135274887085
+epoch 237:
+loss: 1.1863 || main_loss: 1.1859 || raw_div_loss: 4.432607 || div_term: 0.00041 || div_ratio: 0.000347 || lambda_div: 9.26e-05
+train: acc: 0.9522 || macc: 0.9496
+val:   acc: 0.9032 || macc: 0.8962
+duration: 48.030895709991455
+epoch 238:
+loss: 1.1872 || main_loss: 1.1867 || raw_div_loss: 4.429557 || div_term: 0.000413 || div_ratio: 0.000348 || lambda_div: 9.31e-05
+train: acc: 0.9516 || macc: 0.9481
+val:   acc: 0.906 || macc: 0.8982
+duration: 47.8204243183136
+epoch 239:
+loss: 1.1856 || main_loss: 1.1852 || raw_div_loss: 4.427617 || div_term: 0.000415 || div_ratio: 0.000351 || lambda_div: 9.37e-05
+train: acc: 0.9573 || macc: 0.9561
+val:   acc: 0.9018 || macc: 0.8916
+duration: 48.057366371154785
+epoch 240:
+loss: 1.1853 || main_loss: 1.1848 || raw_div_loss: 4.422139 || div_term: 0.000417 || div_ratio: 0.000352 || lambda_div: 9.43e-05
+train: acc: 0.9518 || macc: 0.9489
+val:   acc: 0.9042 || macc: 0.8963
+duration: 47.89074969291687
+epoch 241:
+loss: 1.1817 || main_loss: 1.1812 || raw_div_loss: 4.424003 || div_term: 0.00042 || div_ratio: 0.000356 || lambda_div: 9.49e-05
+train: acc: 0.9573 || macc: 0.9561
+val:   acc: 0.9042 || macc: 0.8985
+duration: 47.834704637527466
+epoch 242:
+loss: 1.1801 || main_loss: 1.1797 || raw_div_loss: 4.418884 || div_term: 0.000422 || div_ratio: 0.000358 || lambda_div: 9.54e-05
+train: acc: 0.9573 || macc: 0.9558
+val:   acc: 0.9018 || macc: 0.8926
+duration: 47.308820486068726
+epoch 243:
+loss: 1.1851 || main_loss: 1.1847 || raw_div_loss: 4.416481 || div_term: 0.000424 || div_ratio: 0.000359 || lambda_div: 9.60e-05
+train: acc: 0.9568 || macc: 0.9557
+val:   acc: 0.9049 || macc: 0.8969
+duration: 47.816672801971436
+epoch 244:
+loss: 1.1863 || main_loss: 1.1859 || raw_div_loss: 4.411739 || div_term: 0.000426 || div_ratio: 0.00036 || lambda_div: 9.66e-05
+train: acc: 0.9527 || macc: 0.9502
+val:   acc: 0.9032 || macc: 0.8953
+duration: 47.91579556465149
+epoch 245:
+loss: 1.187 || main_loss: 1.1865 || raw_div_loss: 4.411645 || div_term: 0.000429 || div_ratio: 0.000362 || lambda_div: 9.71e-05
+train: acc: 0.956 || macc: 0.9558
+val:   acc: 0.9018 || macc: 0.8945
+duration: 47.743210792541504
+epoch 246:
+loss: 1.1874 || main_loss: 1.187 || raw_div_loss: 4.414056 || div_term: 0.000431 || div_ratio: 0.000364 || lambda_div: 9.77e-05
+train: acc: 0.9551 || macc: 0.9549
+val:   acc: 0.9022 || macc: 0.8934
+duration: 47.630966663360596
+epoch 247:
+loss: 1.1892 || main_loss: 1.1888 || raw_div_loss: 4.413069 || div_term: 0.000434 || div_ratio: 0.000365 || lambda_div: 9.83e-05
+train: acc: 0.9531 || macc: 0.9533
+val:   acc: 0.9022 || macc: 0.8945
+duration: 48.073657751083374
+epoch 248:
+loss: 1.1841 || main_loss: 1.1837 || raw_div_loss: 4.413598 || div_term: 0.000436 || div_ratio: 0.000369 || lambda_div: 9.89e-05
+train: acc: 0.9555 || macc: 0.9541
+val:   acc: 0.9028 || macc: 0.8949
+duration: 48.24466371536255
+epoch 249:
+loss: 1.1838 || main_loss: 1.1834 || raw_div_loss: 4.410327 || div_term: 0.000439 || div_ratio: 0.000371 || lambda_div: 9.94e-05
+train: acc: 0.9531 || macc: 0.9527
+val:   acc: 0.9046 || macc: 0.8977
+duration: 47.61585712432861
